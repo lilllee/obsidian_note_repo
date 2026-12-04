@@ -1,0 +1,9 @@
+#!/bin/sh
+# 커밋할 때 README 의 그래프를 다시 만든다 (노트의 머리말에서: scripts/graph.mjs).
+# node 가 없거나 스크립트가 실패해도 커밋은 막지 않는다. 노트를 남기는 것이 먼저다.
+# 이 저장소를 새로 받았으면 한 번:  git config core.hooksPath .githooks
+
+command -v node >/dev/null 2>&1 || { echo "graph: node 가 없어 그래프를 건너뜁니다" >&2; exit 0; }
+node scripts/graph.mjs || { echo "graph: 그래프를 만들지 못했습니다. 그대로 커밋합니다" >&2; exit 0; }
+git add README.md assets/graph-light.svg assets/graph-dark.svg 2>/dev/null || true
+exit 0
