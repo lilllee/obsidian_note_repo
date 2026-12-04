@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "읽은 글/2026-12-04 1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다 GeekNews.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-04 1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다 GeekNews"
+              "title": "README"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "읽은 글/2026-12-04 1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다 GeekNews.md",
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,10 +191,11 @@
   },
   "active": "c7789c870f94b07a",
   "lastOpenFiles": [
+    "읽은 글/2026-12-04 Get in losers, we’re building AI.md",
+    "읽은 글/2026-12-04 1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다 GeekNews.md",
     "assets/graph-light.svg",
     "assets/graph-dark.svg",
     "README.md",
-    "읽은 글/2026-12-04 1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다 GeekNews.md",
     "읽은 글",
     "_dualtr-test/다듬기 시험 (우회 입력).md"
   ]
