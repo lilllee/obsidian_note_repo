@@ -1,10 +1,10 @@
-// node --test scripts/
+// node --test scripts/graph.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from "node:fs";
+import { mkdtempSync, mkdirSync, writeFileSync, rmSync, readdirSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { parseNote, collect, recency, build, updateReadme } from "./graph.mjs";
+import { parseNote, collect, recency, build, write, updateReadme } from "./graph.mjs";
 
 const note = ({ url = "https://example.com/a", saved = "2026-12-04", tags = ["LLM"] } = {}) =>
   `---\nurl: "${url}"\nsaved: ${saved}\ntags:\n${tags.map((tag) => `  - ${tag}`).join("\n")}\n---\n## 한 줄\n글.\n`;
@@ -101,6 +101,34 @@ test("README 는 표시 사이만 바뀌고, 표시가 없으면 끝에 붙는�
   const appended = updateReadme("# 제목\n", section);
   assert.equal(appended, `# 제목\n\n${section}\n`);
   assert.equal(updateReadme(appended, section), appended); // 다시 해도 같다
+});
+
+// GitHub 는 저장소의 그림을 5분 동안 기억한다: 파일 이름이 그대로면 푸시한 직후에는 옛 그림이 보인다.
+// (주소 끝에 ?v=… 를 붙이는 것은 소용없다: GitHub 가 그림 주소로 넘길 때 떼어 버린다.)
+test("그림 파일 이름에 내용의 지문이 들어가고, 그림이 바뀌면 이름도 바뀐다", () => {
+  const root = vault({ "읽은 글/2026-12-04 A.md": note({ tags: ["LLM"] }) });
+  const one = build(root);
+  assert.match(one.files.light, /^graph-light-[0-9a-f]{8}\.svg$/);
+  assert.match(one.files.dark, /^graph-dark-[0-9a-f]{8}\.svg$/);
+  assert.ok(one.section.includes(`srcset="assets/${one.files.dark}"`) && one.section.includes(`src="assets/${one.files.light}"`), one.section);
+  assert.deepEqual(build(root).files, one.files); // 같은 그림이면 같은 이름
+  writeFileSync(join(root, "읽은 글", "2026-12-04 B.md"), note({ tags: ["RAG"] }));
+  const two = build(root);
+  assert.notEqual(two.files.light, one.files.light);
+  assert.notEqual(two.files.dark, one.files.dark);
+  rmSync(root, { recursive: true, force: true });
+});
+
+test("쓸 때 옛 그림은 지우고, README 가 가리키는 그림은 꼭 있다", () => {
+  const root = vault({ "README.md": "# x\n", "읽은 글/2026-12-04 A.md": note({ tags: ["LLM"] }), "assets/graph-light.svg": "<svg/>", "assets/내 그림.svg": "<svg/>" });
+  assert.ok(write(root).changed > 0);
+  writeFileSync(join(root, "읽은 글", "2026-12-04 B.md"), note({ tags: ["RAG"] }));
+  const { files } = write(root);
+  assert.deepEqual(readdirSync(join(root, "assets")).sort(), [files.dark, files.light, "내 그림.svg"].sort()); // 내가 둔 그림은 그대로
+  const readme = readFileSync(join(root, "README.md"), "utf8");
+  assert.ok(readme.includes(`assets/${files.light}`) && readme.includes(`assets/${files.dark}`));
+  assert.equal(write(root).changed, 0); // 바뀐 것이 없으면 아무것도 쓰지 않는다
+  rmSync(root, { recursive: true, force: true });
 });
 
 test("노트가 없어도 만들어진다", () => {

@@ -5,8 +5,8 @@
 <!-- graph:start -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
-  <img src="assets/graph-light.svg" alt="읽은 글 2개와 태그 13개를 이은 그래프" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark-a9990311.svg">
+  <img src="assets/graph-light-cdaa55a3.svg" alt="읽은 글 2개와 태그 13개를 이은 그래프" width="100%">
 </picture>
 
 글 2개, 태그 13개. 마지막으로 남긴 날은 2026-12-04.

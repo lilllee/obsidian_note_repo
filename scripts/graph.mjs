@@ -1,7 +1,7 @@
 // 노트의 머리말(tags, saved)로 README 의 그래프를 만든다.
 //   node scripts/graph.mjs            README.md 와 assets/graph-*.svg 를 다시 쓴다
 // 의존하는 패키지는 없다. 같은 노트에서는 언제 돌려도 같은 결과가 나온다 (오늘 날짜를 쓰지 않는다).
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, rmSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -358,14 +358,21 @@ function safeUrl(url) {
   }
 }
 
-export function renderSection(notes, model) {
+// files: 그림 파일 이름 { light, dark }.
+export function renderSection(notes, model, files = { light: "graph-light.svg", dark: "graph-dark.svg" }) {
   const lines = [START, ""];
   if (notes.length === 0) {
     lines.push("아직 남긴 글이 없다.", "", END);
     return lines.join("\n");
   }
   const alt = `읽은 글 ${model.noteCount}개와 태그 ${model.tagCount}개를 이은 그래프`;
-  lines.push("<picture>", '  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">', `  <img src="assets/graph-light.svg" alt="${xml(alt)}" width="100%">`, "</picture>", "");
+  lines.push(
+    "<picture>",
+    `  <source media="(prefers-color-scheme: dark)" srcset="assets/${files.dark}">`,
+    `  <img src="assets/${files.light}" alt="${xml(alt)}" width="100%">`,
+    "</picture>",
+    "",
+  );
   lines.push(`글 ${model.noteCount}개, 태그 ${model.tagCount}개. 마지막으로 남긴 날은 ${model.latest || "알 수 없음"}.`, "");
 
   const counts = new Map();
@@ -396,23 +403,25 @@ export function build(root = ROOT) {
   const notes = collect(root);
   const model = layout(notes);
   const labels = placeLabels(model);
-  return {
-    notes,
-    model,
-    light: renderSvg(model, labels, notes, "light"),
-    dark: renderSvg(model, labels, notes, "dark"),
-    section: renderSection(notes, model),
-  };
+  const light = renderSvg(model, labels, notes, "light");
+  const dark = renderSvg(model, labels, notes, "dark");
+  // 그림 파일 이름에 내용의 지문을 넣는다. GitHub 와 브라우저는 그림을 몇 분 동안 기억해서, 이름이 그대로면
+  // 푸시한 직후에 옛 그림이 보인다. (주소 끝에 ?v=… 를 붙이는 것은 소용없다: GitHub 가 그림 주소로 넘길 때 떼어 버린다.)
+  const named = (theme, text) => `graph-${theme}-${hash(text).toString(16).padStart(8, "0")}.svg`;
+  const files = { light: named("light", light), dark: named("dark", dark) };
+  return { notes, model, light, dark, files, section: renderSection(notes, model, files) };
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const result = build(ROOT);
-  mkdirSync(join(ROOT, "assets"), { recursive: true });
-  const readmePath = join(ROOT, "README.md");
+// 그림 두 장과 README 를 쓴다. 이 스크립트가 만든 옛 그림(graph-light*.svg, graph-dark*.svg)은 지운다.
+export function write(root = ROOT) {
+  const result = build(root);
+  const assets = join(root, "assets");
+  mkdirSync(assets, { recursive: true });
+  const readmePath = join(root, "README.md");
   const before = existsSync(readmePath) ? readFileSync(readmePath, "utf8") : "";
   const writes = [
-    [join(ROOT, "assets", "graph-light.svg"), result.light],
-    [join(ROOT, "assets", "graph-dark.svg"), result.dark],
+    [join(assets, result.files.light), result.light],
+    [join(assets, result.files.dark), result.dark],
     [readmePath, updateReadme(before, result.section)],
   ];
   let changed = 0;
@@ -421,5 +430,15 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     writeFileSync(path, text);
     changed++;
   }
-  console.log(`graph: 글 ${result.model.noteCount}개, 태그 ${result.model.tagCount}개 — ${changed ? `파일 ${changed}개를 고쳤다` : "바뀐 것이 없다"}`);
+  for (const name of readdirSync(assets)) {
+    if (!/^graph-(light|dark)(-[0-9a-f]{8})?\.svg$/.test(name) || name === result.files.light || name === result.files.dark) continue;
+    rmSync(join(assets, name));
+    changed++;
+  }
+  return { ...result, changed };
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const result = write(ROOT);
+  console.log(`graph: 글 ${result.model.noteCount}개, 태그 ${result.model.tagCount}개 — ${result.changed ? `파일 ${result.changed}개를 고쳤다` : "바뀐 것이 없다"}`);
 }

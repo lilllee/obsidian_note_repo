@@ -5,5 +5,6 @@
 
 command -v node >/dev/null 2>&1 || { echo "graph: node 가 없어 그래프를 건너뜁니다" >&2; exit 0; }
 node scripts/graph.mjs || { echo "graph: 그래프를 만들지 못했습니다. 그대로 커밋합니다" >&2; exit 0; }
-git add README.md assets/graph-light.svg assets/graph-dark.svg 2>/dev/null || true
+# 그림 파일은 내용이 바뀌면 이름도 바뀐다: 새 그림을 올리고 옛 그림이 지워진 것도 함께 올린다 (-A).
+git add -A -- README.md assets 2>/dev/null || true
 exit 0
