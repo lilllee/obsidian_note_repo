@@ -5,20 +5,21 @@
 <!-- graph:start -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark-48d27bbb.svg">
-  <img src="assets/graph-light-dc95bdb5.svg" alt="읽은 글 12개와 태그 60개를 이은 그래프" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark-3fb5b781.svg">
+  <img src="assets/graph-light-d7e0017e.svg" alt="읽은 글 13개와 태그 60개를 이은 그래프" width="100%">
 </picture>
 
-글 12개, 태그 60개. 마지막으로 남긴 날은 2026-12-10.
+글 13개, 태그 60개. 마지막으로 남긴 날은 2026-12-15.
 
 ### 자주 나온 태그
 
-`AI-Agents` 4 &nbsp; `Human-Oversight` 4 &nbsp; `AI-Safety` 3 &nbsp; `AI-Governance` 2 &nbsp; `Code-Visualization` 2 &nbsp; `Inference-Latency` 2 &nbsp; `Program-Comprehension` 2 &nbsp; `Rapid-Prototyping` 2 &nbsp; `Repository-Analysis` 2 &nbsp; `Software-Architecture` 2 &nbsp; `Speech-Generation` 2 &nbsp; `Access-Control` 1 &nbsp; `AI-Assisted-Design` 1 &nbsp; `AI-Capability-Diffusion` 1 &nbsp; `AI-Literacy` 1 &nbsp; `AI-Superintelligence` 1 &nbsp; `AI-Training-Transparency` 1 &nbsp; `API-Compatibility` 1 &nbsp; `Attack-Surface` 1 &nbsp; `Audio-Tokenization` 1 &nbsp; `Automatic-Speech-Recognition` 1 &nbsp; `Christian-Theology` 1 &nbsp; `Code-Review` 1 &nbsp; `Collaborative-Editing` 1
+`AI-Agents` 4 &nbsp; `Human-Oversight` 4 &nbsp; `AI-Safety` 3 &nbsp; `Program-Comprehension` 3 &nbsp; `Software-Architecture` 3 &nbsp; `AI-Governance` 2 &nbsp; `Code-Review` 2 &nbsp; `Code-Visualization` 2 &nbsp; `Inference-Latency` 2 &nbsp; `Prompt-Engineering` 2 &nbsp; `Rapid-Prototyping` 2 &nbsp; `Repository-Analysis` 2 &nbsp; `Speech-Generation` 2 &nbsp; `Technical-Documentation` 2 &nbsp; `Access-Control` 1 &nbsp; `AI-Assisted-Design` 1 &nbsp; `AI-Capability-Diffusion` 1 &nbsp; `AI-Literacy` 1 &nbsp; `AI-Superintelligence` 1 &nbsp; `AI-Training-Transparency` 1 &nbsp; `API-Compatibility` 1 &nbsp; `Attack-Surface` 1 &nbsp; `Audio-Tokenization` 1 &nbsp; `Automatic-Speech-Recognition` 1
 
 ### 최근 읽은 글
 
 | 날짜 | 글 | 태그 |
 | --- | --- | --- |
+| 2026-12-15 | [Oxide의 기술 리뷰 방식 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-15%20Oxide%EC%9D%98%20%EA%B8%B0%EC%88%A0%20%EB%A6%AC%EB%B7%B0%20%EB%B0%A9%EC%8B%9D%20GeekNews.md) ([원문](https://news.hada.io/topic?id=39021&utm_source=geeknews&utm_medium=rss&utm_campaign=news&ref=hackertab.dev)) | `Code-Review` `Program-Comprehension` `Prompt-Engineering` `Software-Architecture` `Technical-Documentation` |
 | 2026-12-10 | [Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-10%20Ask%20HN%20AI%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%8A%94%20%EB%8A%A5%EB%A0%A5%EC%9D%80%20%EB%B3%84%20%EC%9D%98%EB%AF%B8%EA%B0%80%20%EC%97%86%EC%9D%84%EA%B9%8C%EC%9A%94%20GeekNews.md) ([원문](https://news.hada.io/topic?id=38581)) | `Rapid-Prototyping` `Human-Oversight` `Prompt-Engineering` `Requirements-Engineering` `AI-Agents` `AI-Literacy` |
 | 2026-12-10 | [microsoft VibeVoice Open-Source Frontier Voice AI](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-10%20microsoft%20VibeVoice%20Open-Source%20Frontier%20Voice%20AI.md) ([원문](https://github.com/microsoft/VibeVoice)) | `Automatic-Speech-Recognition` `Speaker-Diarization` `Audio-Tokenization` `Model-Quantization` `Inference-Latency` `Speech-Generation` `AI-Safety` |
 | 2026-12-09 | [Get in losers, we’re building AI](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-04%20Get%20in%20losers%2C%20we%E2%80%99re%20building%20AI.md) ([원문](https://geohot.github.io/blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html)) | `AI-Safety` `AI-Governance` `AI-Capability-Diffusion` `AI-Training-Transparency` `GPU-Export-Controls` |
