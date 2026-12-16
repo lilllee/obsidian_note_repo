@@ -5,20 +5,21 @@
 <!-- graph:start -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark-048152ed.svg">
-  <img src="assets/graph-light-3557b967.svg" alt="읽은 글 14개와 태그 60개를 이은 그래프" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark-cbd3b57d.svg">
+  <img src="assets/graph-light-cf4c28ff.svg" alt="읽은 글 15개와 태그 64개를 이은 그래프" width="100%">
 </picture>
 
-글 14개, 태그 60개. 마지막으로 남긴 날은 2026-12-15.
+글 15개, 태그 64개. 마지막으로 남긴 날은 2026-12-16.
 
 ### 자주 나온 태그
 
-`AI-Agents` 4 &nbsp; `Human-Oversight` 4 &nbsp; `AI-Safety` 3 &nbsp; `Program-Comprehension` 3 &nbsp; `Software-Architecture` 3 &nbsp; `AI-Assisted-Design` 2 &nbsp; `AI-Capability-Diffusion` 2 &nbsp; `AI-Governance` 2 &nbsp; `AI-Literacy` 2 &nbsp; `Code-Review` 2 &nbsp; `Code-Visualization` 2 &nbsp; `Inference-Latency` 2 &nbsp; `Job-Displacement` 2 &nbsp; `Product-Management` 2 &nbsp; `Prompt-Engineering` 2 &nbsp; `Rapid-Prototyping` 2 &nbsp; `Repository-Analysis` 2 &nbsp; `Speech-Generation` 2 &nbsp; `Technical-Documentation` 2 &nbsp; `Access-Control` 1 &nbsp; `AI-Superintelligence` 1 &nbsp; `AI-Training-Transparency` 1 &nbsp; `API-Compatibility` 1 &nbsp; `Attack-Surface` 1
+`AI-Agents` 4 &nbsp; `Human-Oversight` 4 &nbsp; `AI-Safety` 3 &nbsp; `Program-Comprehension` 3 &nbsp; `Software-Architecture` 3 &nbsp; `AI-Assisted-Design` 2 &nbsp; `AI-Capability-Diffusion` 2 &nbsp; `AI-Governance` 2 &nbsp; `AI-Literacy` 2 &nbsp; `Code-Review` 2 &nbsp; `Code-Visualization` 2 &nbsp; `Inference-Latency` 2 &nbsp; `Job-Displacement` 2 &nbsp; `Product-Management` 2 &nbsp; `Prompt-Engineering` 2 &nbsp; `Rapid-Prototyping` 2 &nbsp; `Repository-Analysis` 2 &nbsp; `Software-Testing` 2 &nbsp; `Speech-Generation` 2 &nbsp; `Technical-Documentation` 2 &nbsp; `Access-Control` 1 &nbsp; `AI-Superintelligence` 1 &nbsp; `AI-Training-Transparency` 1 &nbsp; `API-Compatibility` 1
 
 ### 최근 읽은 글
 
 | 날짜 | 글 | 태그 |
 | --- | --- | --- |
+| 2026-12-16 | [How we made our CI 3x faster](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20How%20we%20made%20our%20CI%203x%20faster.md) ([원문](https://glass.ramp.com/news/how-we-made-our-ci-3x-faster)) | `Continuous-Integration` `Software-Testing` `Performance-Profiling` `Test-Parallelization` `CI-Pipeline-Optimization` |
 | 2026-12-15 | [Oxide의 기술 리뷰 방식 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-15%20Oxide%EC%9D%98%20%EA%B8%B0%EC%88%A0%20%EB%A6%AC%EB%B7%B0%20%EB%B0%A9%EC%8B%9D%20GeekNews.md) ([원문](https://news.hada.io/topic?id=39021&utm_source=geeknews&utm_medium=rss&utm_campaign=news&ref=hackertab.dev)) | `Code-Review` `Program-Comprehension` `Prompt-Engineering` `Software-Architecture` `Technical-Documentation` |
 | 2026-12-15 | [The Amplification Gap](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-15%20The%20Amplification%20Gap.md) ([원문](https://writing.nikunjk.com/p/the-amplification-gap)) | `AI-Capability-Diffusion` `Job-Displacement` `Product-Management` `AI-Assisted-Design` `AI-Literacy` |
 | 2026-12-10 | [Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-10%20Ask%20HN%20AI%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%8A%94%20%EB%8A%A5%EB%A0%A5%EC%9D%80%20%EB%B3%84%20%EC%9D%98%EB%AF%B8%EA%B0%80%20%EC%97%86%EC%9D%84%EA%B9%8C%EC%9A%94%20GeekNews.md) ([원문](https://news.hada.io/topic?id=38581)) | `Rapid-Prototyping` `Human-Oversight` `Prompt-Engineering` `Requirements-Engineering` `AI-Agents` `AI-Literacy` |
