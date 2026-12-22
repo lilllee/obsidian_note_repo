@@ -5,20 +5,21 @@
 <!-- graph:start -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark-1799864f.svg">
-  <img src="assets/graph-light-cbd08aa1.svg" alt="읽은 글 17개와 태그 73개를 이은 그래프" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark-71738f71.svg">
+  <img src="assets/graph-light-34b1361e.svg" alt="읽은 글 18개와 태그 73개를 이은 그래프" width="100%">
 </picture>
 
-글 17개, 태그 73개. 마지막으로 남긴 날은 2026-12-16.
+글 18개, 태그 73개. 마지막으로 남긴 날은 2026-12-22.
 
 ### 자주 나온 태그
 
-`AI-Agents` 6 &nbsp; `Human-Oversight` 4 &nbsp; `AI-Safety` 3 &nbsp; `Program-Comprehension` 3 &nbsp; `Software-Architecture` 3 &nbsp; `Software-Testing` 3 &nbsp; `AI-Assisted-Design` 2 &nbsp; `AI-Capability-Diffusion` 2 &nbsp; `AI-Governance` 2 &nbsp; `AI-Literacy` 2 &nbsp; `Code-Review` 2 &nbsp; `Code-Visualization` 2 &nbsp; `Inference-Latency` 2 &nbsp; `Job-Displacement` 2 &nbsp; `Product-Management` 2 &nbsp; `Prompt-Engineering` 2 &nbsp; `Rapid-Prototyping` 2 &nbsp; `Repository-Analysis` 2 &nbsp; `Speech-Generation` 2 &nbsp; `Technical-Documentation` 2 &nbsp; `Test-Parallelization` 2 &nbsp; `Access-Control` 1 &nbsp; `AI-Superintelligence` 1 &nbsp; `AI-Training-Transparency` 1
+`AI-Agents` 6 &nbsp; `AI-Safety` 4 &nbsp; `Human-Oversight` 4 &nbsp; `AI-Capability-Diffusion` 3 &nbsp; `AI-Governance` 3 &nbsp; `AI-Literacy` 3 &nbsp; `Job-Displacement` 3 &nbsp; `Program-Comprehension` 3 &nbsp; `Software-Architecture` 3 &nbsp; `Software-Testing` 3 &nbsp; `AI-Assisted-Design` 2 &nbsp; `Code-Review` 2 &nbsp; `Code-Visualization` 2 &nbsp; `Inference-Latency` 2 &nbsp; `Product-Management` 2 &nbsp; `Prompt-Engineering` 2 &nbsp; `Rapid-Prototyping` 2 &nbsp; `Repository-Analysis` 2 &nbsp; `Speech-Generation` 2 &nbsp; `Technical-Documentation` 2 &nbsp; `Test-Parallelization` 2 &nbsp; `Access-Control` 1 &nbsp; `AI-Superintelligence` 1 &nbsp; `AI-Training-Transparency` 1
 
 ### 최근 읽은 글
 
 | 날짜 | 글 | 태그 |
 | --- | --- | --- |
+| 2026-12-22 | [It’s already too late](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-22%20It%E2%80%99s%20already%20too%20late.md) ([원문](https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html)) | `AI-Capability-Diffusion` `AI-Governance` `Job-Displacement` `AI-Literacy` `AI-Safety` |
 | 2026-12-16 | [AI 시대에 WebAssembly를 다시 주목해야 하는 이유 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20AI%20%EC%8B%9C%EB%8C%80%EC%97%90%20WebAssembly%EB%A5%BC%20%EB%8B%A4%EC%8B%9C%20%EC%A3%BC%EB%AA%A9%ED%95%B4%EC%95%BC%20%ED%95%98%EB%8A%94%20%EC%9D%B4%EC%9C%A0%20GeekNews.md) ([원문](https://news.hada.io/topic?id=39060)) | `WebAssembly` `WASI` `AI-Agents` `Sandboxing` `Formal-Verification` `Serverless-Computing` `Memory-Safety` |
 | 2026-12-16 | [How we made our CI 3x faster](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20How%20we%20made%20our%20CI%203x%20faster.md) ([원문](https://glass.ramp.com/news/how-we-made-our-ci-3x-faster)) | `Continuous-Integration` `Software-Testing` `Performance-Profiling` `Test-Parallelization` `CI-Pipeline-Optimization` |
 | 2026-12-16 | [Tear](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20Tear.md) ([원문](https://github.com/anomalyco/tear)) | `Software-Testing` `Property-Based-Testing` `Concurrency-Testing` `Race-Condition` `AI-Agents` `Test-Parallelization` |
