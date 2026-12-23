@@ -1,6 +1,6 @@
 // 읽은 글 가운데 공개해도 되는 것만 골라 블로그의 "읽은 글" 페이지 자료(JSON)를 만든다.
 //   node scripts/reading.mjs <블로그 폴더>/priv/reading.json [--force]
-// 올리는 것은 날짜, 제목, 주소, 출처, 한 줄 요약뿐이다. 원문, 인사이트, 옮긴 문장, 메모는 올리지 않는다.
+// 올리는 것은 날짜, 제목, 주소, 출처, 한 줄 요약, 영문 태그뿐이다. 원문, 인사이트, 옮긴 문장, 메모는 올리지 않는다.
 // 확실하지 않으면 올리지 않는다. 까닭은 docs/superpowers/specs/2026-12-23-blog-reading-page-design.md 에 있다.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
@@ -32,6 +32,19 @@ function publishOf(text) {
   if (values.length === 0) return "open";
   const value = values[0].trim().replace(/^(["'])(.*)\1$/, "$2").toLowerCase();
   return values.length === 1 && ["true", "title"].includes(value) ? value : "false";
+}
+
+// 확장이 다는 태그의 모양 (AI-Safety, WebAssembly). 직접 단 개인 태그가 새지 않게 이 모양이 아니면 올리지 않는다.
+const PUBLIC_TAG = /^(?=.{1,40}$)[A-Z][A-Za-z0-9+#.]*(?:-[A-Za-z0-9+#.]+)*$/;
+
+function publicTags(text) {
+  const { head } = split(text);
+  const at = head.findIndex((line) => /^["']?tags["']?\s*:/i.test(line));
+  if (at < 0) return [];
+  const inline = head[at].slice(head[at].indexOf(":") + 1).trim();
+  const values = inline ? inline.replace(/^\[(.*)\]$/, "$1").split(",") : [];
+  for (let i = at + 1; !inline && /^\s*-\s/.test(head[i] ?? ""); i++) values.push(head[i].replace(/^\s*-\s+/, ""));
+  return [...new Set(values.map((value) => value.trim().replace(/^(["'])(.*)\1$/, "$2")).filter((value) => PUBLIC_TAG.test(value)))];
 }
 
 // ---------- 저작권 ----------
@@ -89,6 +102,7 @@ export const toItem = (note, text) => ({
   url: cleanUrl(note.url),
   source: note.source,
   summary: publicSummary(text),
+  tags: publicTags(text),
 });
 
 // ---------- 공개된 글인지 ----------

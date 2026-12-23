@@ -14,9 +14,9 @@ const LOGIN = page("<title>Sign in</title>");
 const LISTED = [{ url: "https://example.com/a", title: "A Title" }];
 const one = async (textOptions, { more, published = [], request = OPEN } = {}) => (await build([{ note: note(more), text: text(textOptions) }], published, request)).items;
 
-test("올리는 것은 날짜, 제목, 주소, 출처, 요약뿐이다", () => {
+test("올리는 것은 날짜, 제목, 주소, 출처, 요약, 태그뿐이다", () => {
   const item = toItem(note(), text());
-  assert.deepEqual(item, { date: "2026-12-04", title: "A Title", url: "https://example.com/a", source: "example.com", summary: SUMMARY });
+  assert.deepEqual(item, { date: "2026-12-04", title: "A Title", url: "https://example.com/a", source: "example.com", summary: SUMMARY, tags: [] });
 });
 
 // ---------- 요약 ----------
@@ -42,6 +42,24 @@ test("요약 자리에 덧붙인 글은 올리지 않는다", () => {
   assert.equal(toItem(note(), text({ summary: `${SUMMARY}\n\n사내 비밀` })).summary, SUMMARY); // 첫 문단만
   for (const extra of ["\n사내 비밀", "\n---\n사내 비밀", "%%사내 비밀%%", "<!-- 사내 비밀 -->", "[[사내 비밀]]"]) assert.equal(toItem(note(), text({ summary: `요점이다 ${extra}` })).summary, "", extra);
   assert.equal(toItem(note(), text({ memo: "## 한 줄\n\n사내 비밀" })).summary, ""); // 메모 안에 같은 소제목
+});
+
+// ---------- 태그 ----------
+
+test("태그는 대문자로 시작하는 영문 태그만 올린다", () => {
+  const tags = (head) => toItem(note(), text({ head })).tags;
+  assert.deepEqual(tags('tags:\n  - AI-Safety\n  - "WebAssembly"\n  - \'C++\'\n  - Node.js\n'), ["AI-Safety", "WebAssembly", "C++", "Node.js"]);
+  assert.deepEqual(tags("tags: [AI-Agents, 이직준비, Rust]\n"), ["AI-Agents", "Rust"]);
+  assert.deepEqual(tags("Tags: Rust\n"), ["Rust"]);
+  assert.deepEqual(tags("tags:\n  - 이직준비\n  - private\n  - Work/김팀장\n  - Rust # 면담용\n  - Meeting With Kim\n  - <b>\n"), []);
+  assert.deepEqual(tags("tags:\n  - Rust\n  - Rust\naliases:\n  - Secret-Name\n"), ["Rust"]);
+  assert.deepEqual(tags("tags:\npublish: true\n"), []);
+  assert.deepEqual(toItem(note(), text({ memo: "tags:\n  - Secret-Name" })).tags, []);
+});
+
+test("요약을 뺀 글도 태그는 올린다", async () => {
+  const [item] = await one({ head: "tags:\n  - Rust\npublish: title\n" });
+  assert.deepEqual([item.summary, item.tags], ["", ["Rust"]]);
 });
 
 // ---------- 주소 ----------
