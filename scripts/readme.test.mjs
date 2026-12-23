@@ -76,6 +76,9 @@ test("머리말이 없거나, 닫히지 않았거나, 날짜와 주소가 모두
 test("요약의 꾸밈과 확장이 붙인 백슬래시는 보이지 않는다", () => {
   const { summary } = parseNote(note({ summary: "**굵게** \\$20 \\<div [글](https://x.y) `code`" }), "a.md");
   assert.equal(summary, "굵게 $20 <div 글 code");
+  const read = (text) => parseNote(note({ summary: text }), "a.md").summary;
+  assert.equal(read("2**10 은 1024, src/**/*.ts"), "2**10 은 1024, src/**/*.ts"); // 짝이 없는 별표는 글자다
+  assert.equal(read("[**굵게** a\\_b](https://x.y)"), "굵게 a_b"); // 링크 이름 안의 꾸밈도 뗀다
 });
 
 test("최근 글은 제목, 요약, 날짜와 출처를 한 줄에 적는다", () => {

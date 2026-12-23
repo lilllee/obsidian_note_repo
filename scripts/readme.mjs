@@ -26,10 +26,11 @@ function httpUrl(url) {
 }
 
 // 꾸밈을 떼고 글자만 남긴다. 확장은 노트를 안전하게 하려고 백슬래시와 폭 없는 빈칸을 넣어 둔다: 그것도 뗀다.
+// 영문·숫자나 "/" 바로 뒤의 ** 는 굵게가 아니라 글자로 본다 (2**10, src/**).
 const plain = (text) =>
   text
     .replace(/\u200B/g, "")
-    .replace(/\\([!-/:-@[-`{-~])|`+([^`]+)`+|\[([^\]]*)\]\(https?:[^)\s]*\)|\*\*/g, (whole, escaped, code, label) => escaped ?? code ?? label ?? "");
+    .replace(/\\([!-/:-@[-`{-~])|`+([^`]+)`+|\[((?:\\.|[^\]\\])*)\]\(https?:[^)\s]*\)|(?<![A-Za-z0-9_/])\*\*(?=\S)(.*?\S)\*\*/g, (whole, escaped, code, label, bold) => escaped ?? code ?? plain(label ?? bold));
 
 // "한 줄" 절의 글. 없으면 "".
 function readSummary(lines) {
