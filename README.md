@@ -5,21 +5,22 @@
 <!-- graph:start -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark-f9ce5f78.svg">
-  <img src="assets/graph-light-93d852fd.svg" alt="읽은 글 19개와 태그 73개를 이은 그래프" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark-bd90845e.svg">
+  <img src="assets/graph-light-875c4562.svg" alt="읽은 글 20개와 태그 78개를 이은 그래프" width="100%">
 </picture>
 
-글 19개, 태그 73개. 마지막으로 남긴 날은 2026-12-23.
+글 20개, 태그 78개. 마지막으로 남긴 날은 2026-12-23.
 
 ### 자주 나온 태그
 
-`AI-Agents` 6 &nbsp; `AI-Safety` 4 &nbsp; `Human-Oversight` 4 &nbsp; `Software-Architecture` 4 &nbsp; `AI-Capability-Diffusion` 3 &nbsp; `AI-Governance` 3 &nbsp; `AI-Literacy` 3 &nbsp; `Job-Displacement` 3 &nbsp; `Program-Comprehension` 3 &nbsp; `Software-Testing` 3 &nbsp; `Technical-Documentation` 3 &nbsp; `AI-Assisted-Design` 2 &nbsp; `Code-Review` 2 &nbsp; `Code-Visualization` 2 &nbsp; `Inference-Latency` 2 &nbsp; `Product-Design` 2 &nbsp; `Product-Management` 2 &nbsp; `Prompt-Engineering` 2 &nbsp; `Rapid-Prototyping` 2 &nbsp; `Repository-Analysis` 2 &nbsp; `Speech-Generation` 2 &nbsp; `Test-Parallelization` 2 &nbsp; `User-Research` 2 &nbsp; `Access-Control` 1
+`AI-Agents` 7 &nbsp; `AI-Safety` 4 &nbsp; `Human-Oversight` 4 &nbsp; `Software-Architecture` 4 &nbsp; `AI-Capability-Diffusion` 3 &nbsp; `AI-Governance` 3 &nbsp; `AI-Literacy` 3 &nbsp; `Job-Displacement` 3 &nbsp; `Program-Comprehension` 3 &nbsp; `Software-Testing` 3 &nbsp; `Technical-Documentation` 3 &nbsp; `AI-Assisted-Design` 2 &nbsp; `Code-Review` 2 &nbsp; `Code-Visualization` 2 &nbsp; `Inference-Latency` 2 &nbsp; `Product-Design` 2 &nbsp; `Product-Management` 2 &nbsp; `Prompt-Engineering` 2 &nbsp; `Rapid-Prototyping` 2 &nbsp; `Repository-Analysis` 2 &nbsp; `Speech-Generation` 2 &nbsp; `Test-Parallelization` 2 &nbsp; `User-Research` 2 &nbsp; `Access-Control` 1
 
 ### 최근 읽은 글
 
 | 날짜 | 글 | 태그 |
 | --- | --- | --- |
 | 2026-12-23 | [개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80%20%EA%B8%B0%EC%88%A0%20%EB%AC%B8%EC%84%9C%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%A0%A4%EB%A9%B4%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%97%B0%EC%8A%B5%ED%95%B4%EC%95%BC%20%ED%95%A0%EA%B9%8C%EC%9A%94%20GeekNews.md) ([원문](https://news.hada.io/topic?id=39464)) | `Technical-Documentation` `Product-Design` `Software-Architecture` `User-Research` |
+| 2026-12-23 | [JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20JetBrains%2C%20%E2%80%9C%EA%B8%B0%EC%A1%B4%20IDE%EB%8A%94%20%EC%82%AC%EB%9D%BC%EC%A7%80%EA%B3%A0%20%EC%9E%88%EB%8B%A4%E2%80%9D%20%E2%80%94%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%ED%86%B5%ED%95%A9%20%EA%B0%9C%EB%B0%9C%20%ED%99%98%EA%B2%BD%20Focus%EC%99%80%20GeekNews.md) ([원문](https://news.hada.io/topic?id=39547)) | `JetBrains` `AI-Agents` `IDE-Architecture` `Code-Analysis` `Plugin-Compatibility` `Developer-Tooling` |
 | 2026-12-22 | [It’s already too late](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-22%20It%E2%80%99s%20already%20too%20late.md) ([원문](https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html)) | `AI-Capability-Diffusion` `AI-Governance` `Job-Displacement` `AI-Literacy` `AI-Safety` |
 | 2026-12-16 | [AI 시대에 WebAssembly를 다시 주목해야 하는 이유 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20AI%20%EC%8B%9C%EB%8C%80%EC%97%90%20WebAssembly%EB%A5%BC%20%EB%8B%A4%EC%8B%9C%20%EC%A3%BC%EB%AA%A9%ED%95%B4%EC%95%BC%20%ED%95%98%EB%8A%94%20%EC%9D%B4%EC%9C%A0%20GeekNews.md) ([원문](https://news.hada.io/topic?id=39060)) | `WebAssembly` `WASI` `AI-Agents` `Sandboxing` `Formal-Verification` `Serverless-Computing` `Memory-Safety` |
 | 2026-12-16 | [How we made our CI 3x faster](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20How%20we%20made%20our%20CI%203x%20faster.md) ([원문](https://glass.ramp.com/news/how-we-made-our-ci-3x-faster)) | `Continuous-Integration` `Software-Testing` `Performance-Profiling` `Test-Parallelization` `CI-Pipeline-Optimization` |
