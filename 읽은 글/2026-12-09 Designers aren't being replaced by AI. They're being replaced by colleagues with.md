@@ -1,6 +1,7 @@
 ---
 url: "https://andybudd.com/archives/2026/11/designers-aren-t-being-replaced-by-ai-they-re-being-replaced-by-colleagues-with-ai"
 saved: 2026-12-09
+publish: title
 tags:
   - AI-Assisted-Design
   - Product-Design

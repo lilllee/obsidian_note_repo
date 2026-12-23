@@ -1,0 +1,42 @@
+# 노트가 바뀌면 블로그의 "읽은 글" 자료(priv/reading.json)를 다시 만든다. 바뀐 것이 있을 때만 커밋하고, 커밋하면 블로그가 배포된다.
+# BLOG_DEPLOY_KEY: lilllee/blog 에만 쓸 수 있는 배포 키
+name: Publish reading list
+on:
+  push:
+    branches: [main]
+    paths: ["읽은 글/**", "scripts/*.mjs", ".github/workflows/reading.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: reading
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: note
+      - uses: actions/checkout@v4
+        with:
+          repository: lilllee/blog
+          ref: master
+          ssh-key: ${{ secrets.BLOG_DEPLOY_KEY }}
+          path: blog
+      - name: Check the publishing rules
+        run: node --test note/scripts/reading.test.mjs
+      - name: Build the list
+        run: node note/scripts/reading.mjs blog/priv/reading.json
+      - name: Commit when it changed
+        working-directory: blog
+        run: |
+          if git diff --quiet -- priv/reading.json; then
+            echo "바뀐 것이 없다"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "읽은 글 갱신" -- priv/reading.json
+          git pull --rebase
+          git push

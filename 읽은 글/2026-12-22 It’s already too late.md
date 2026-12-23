@@ -1,6 +1,7 @@
 ---
 url: "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html"
 saved: 2026-12-22
+publish: title
 tags:
   - AI-Capability-Diffusion
   - AI-Governance

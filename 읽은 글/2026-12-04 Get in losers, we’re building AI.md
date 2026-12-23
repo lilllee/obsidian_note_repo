@@ -1,6 +1,7 @@
 ---
 url: "https://geohot.github.io/blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html"
 saved: 2026-12-09
+publish: title
 tags:
   - AI-Safety
   - AI-Governance
