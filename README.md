@@ -1,44 +1,46 @@
-# obsidian_note_repo
+# 읽은 글
 
-읽은 글에서 뽑은 인사이트와 원문을 모아 두는 곳. 브라우저 확장 [ai-dual-translate](https://github.com/lilllee/ai-dual-translate)의 "Obsidian에 남기기"가 `읽은 글/` 아래에 노트를 쓴다.
+<!-- notes:start -->
 
-<!-- graph:start -->
+글 20개 · 마지막 2026-12-23
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark-bd90845e.svg">
-  <img src="assets/graph-light-875c4562.svg" alt="읽은 글 20개와 태그 78개를 이은 그래프" width="100%">
-</picture>
+### 최근 글
 
-글 20개, 태그 78개. 마지막으로 남긴 날은 2026-12-23.
+**[개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80%20%EA%B8%B0%EC%88%A0%20%EB%AC%B8%EC%84%9C%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%A0%A4%EB%A9%B4%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%97%B0%EC%8A%B5%ED%95%B4%EC%95%BC%20%ED%95%A0%EA%B9%8C%EC%9A%94%20GeekNews.md)**<br>기술 문서를 잘 쓰기 위한 가장 확실한 지름길은 잘 쓴 문서를 많이 읽고, 그 문서가 왜 좋은지 구체적으로 분석하는 것이다.<br><sub>12.23 · [GeekNews](https://news.hada.io/topic?id=39464)</sub>
 
-### 자주 나온 태그
+**[JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20JetBrains%2C%20%E2%80%9C%EA%B8%B0%EC%A1%B4%20IDE%EB%8A%94%20%EC%82%AC%EB%9D%BC%EC%A7%80%EA%B3%A0%20%EC%9E%88%EB%8B%A4%E2%80%9D%20%E2%80%94%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%ED%86%B5%ED%95%A9%20%EA%B0%9C%EB%B0%9C%20%ED%99%98%EA%B2%BD%20Focus%EC%99%80%20GeekNews.md)**<br>JetBrains가 IDE를 에디터\+플러그인 구조로 재편하고 코드 분석 엔진을 AI 에이전트에 직접 노출시키려 하지만, 정식 출시와 가격 모두 미정이며 기존 IDE의 서비스 종료 계획은 없다.<br><sub>12.23 · [GeekNews](https://news.hada.io/topic?id=39547)</sub>
 
-`AI-Agents` 7 &nbsp; `AI-Safety` 4 &nbsp; `Human-Oversight` 4 &nbsp; `Software-Architecture` 4 &nbsp; `AI-Capability-Diffusion` 3 &nbsp; `AI-Governance` 3 &nbsp; `AI-Literacy` 3 &nbsp; `Job-Displacement` 3 &nbsp; `Program-Comprehension` 3 &nbsp; `Software-Testing` 3 &nbsp; `Technical-Documentation` 3 &nbsp; `AI-Assisted-Design` 2 &nbsp; `Code-Review` 2 &nbsp; `Code-Visualization` 2 &nbsp; `Inference-Latency` 2 &nbsp; `Product-Design` 2 &nbsp; `Product-Management` 2 &nbsp; `Prompt-Engineering` 2 &nbsp; `Rapid-Prototyping` 2 &nbsp; `Repository-Analysis` 2 &nbsp; `Speech-Generation` 2 &nbsp; `Test-Parallelization` 2 &nbsp; `User-Research` 2 &nbsp; `Access-Control` 1
+**[It’s already too late](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-22%20It%E2%80%99s%20already%20too%20late.md)**<br>AI가 디지털 작업의 비용을 0으로 만들고 있어, 지식재산권과 IP 중심 비즈니스 모델은 되돌릴 수 없이 무너지고 있다.<br><sub>12.22 · [geohot.github.io](https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html)</sub>
 
-### 최근 읽은 글
+**[AI 시대에 WebAssembly를 다시 주목해야 하는 이유](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20AI%20%EC%8B%9C%EB%8C%80%EC%97%90%20WebAssembly%EB%A5%BC%20%EB%8B%A4%EC%8B%9C%20%EC%A3%BC%EB%AA%A9%ED%95%B4%EC%95%BC%20%ED%95%98%EB%8A%94%20%EC%9D%B4%EC%9C%A0%20GeekNews.md)**<br>AI가 WebAssembly의 개발 비용과 툴체인 복잡성을 낮추면서, 동시에 에이전트가 생성한 코드를 격리 실행할 샌드박스로 Wasm의 수요가 커지고 있다.<br><sub>12.16 · [GeekNews](https://news.hada.io/topic?id=39060)</sub>
 
-| 날짜 | 글 | 태그 |
-| --- | --- | --- |
-| 2026-12-23 | [개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80%20%EA%B8%B0%EC%88%A0%20%EB%AC%B8%EC%84%9C%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%A0%A4%EB%A9%B4%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%97%B0%EC%8A%B5%ED%95%B4%EC%95%BC%20%ED%95%A0%EA%B9%8C%EC%9A%94%20GeekNews.md) ([원문](https://news.hada.io/topic?id=39464)) | `Technical-Documentation` `Product-Design` `Software-Architecture` `User-Research` |
-| 2026-12-23 | [JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20JetBrains%2C%20%E2%80%9C%EA%B8%B0%EC%A1%B4%20IDE%EB%8A%94%20%EC%82%AC%EB%9D%BC%EC%A7%80%EA%B3%A0%20%EC%9E%88%EB%8B%A4%E2%80%9D%20%E2%80%94%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%ED%86%B5%ED%95%A9%20%EA%B0%9C%EB%B0%9C%20%ED%99%98%EA%B2%BD%20Focus%EC%99%80%20GeekNews.md) ([원문](https://news.hada.io/topic?id=39547)) | `JetBrains` `AI-Agents` `IDE-Architecture` `Code-Analysis` `Plugin-Compatibility` `Developer-Tooling` |
-| 2026-12-22 | [It’s already too late](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-22%20It%E2%80%99s%20already%20too%20late.md) ([원문](https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html)) | `AI-Capability-Diffusion` `AI-Governance` `Job-Displacement` `AI-Literacy` `AI-Safety` |
-| 2026-12-16 | [AI 시대에 WebAssembly를 다시 주목해야 하는 이유 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20AI%20%EC%8B%9C%EB%8C%80%EC%97%90%20WebAssembly%EB%A5%BC%20%EB%8B%A4%EC%8B%9C%20%EC%A3%BC%EB%AA%A9%ED%95%B4%EC%95%BC%20%ED%95%98%EB%8A%94%20%EC%9D%B4%EC%9C%A0%20GeekNews.md) ([원문](https://news.hada.io/topic?id=39060)) | `WebAssembly` `WASI` `AI-Agents` `Sandboxing` `Formal-Verification` `Serverless-Computing` `Memory-Safety` |
-| 2026-12-16 | [How we made our CI 3x faster](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20How%20we%20made%20our%20CI%203x%20faster.md) ([원문](https://glass.ramp.com/news/how-we-made-our-ci-3x-faster)) | `Continuous-Integration` `Software-Testing` `Performance-Profiling` `Test-Parallelization` `CI-Pipeline-Optimization` |
-| 2026-12-16 | [Tear](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20Tear.md) ([원문](https://github.com/anomalyco/tear)) | `Software-Testing` `Property-Based-Testing` `Concurrency-Testing` `Race-Condition` `AI-Agents` `Test-Parallelization` |
-| 2026-12-15 | [Oxide의 기술 리뷰 방식 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-15%20Oxide%EC%9D%98%20%EA%B8%B0%EC%88%A0%20%EB%A6%AC%EB%B7%B0%20%EB%B0%A9%EC%8B%9D%20GeekNews.md) ([원문](https://news.hada.io/topic?id=39021&utm_source=geeknews&utm_medium=rss&utm_campaign=news&ref=hackertab.dev)) | `Code-Review` `Program-Comprehension` `Prompt-Engineering` `Software-Architecture` `Technical-Documentation` |
-| 2026-12-15 | [The Amplification Gap](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-15%20The%20Amplification%20Gap.md) ([원문](https://writing.nikunjk.com/p/the-amplification-gap)) | `AI-Capability-Diffusion` `Job-Displacement` `Product-Management` `AI-Assisted-Design` `AI-Literacy` |
-| 2026-12-10 | [Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-10%20Ask%20HN%20AI%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%8A%94%20%EB%8A%A5%EB%A0%A5%EC%9D%80%20%EB%B3%84%20%EC%9D%98%EB%AF%B8%EA%B0%80%20%EC%97%86%EC%9D%84%EA%B9%8C%EC%9A%94%20GeekNews.md) ([원문](https://news.hada.io/topic?id=38581)) | `Rapid-Prototyping` `Human-Oversight` `Prompt-Engineering` `Requirements-Engineering` `AI-Agents` `AI-Literacy` |
-| 2026-12-10 | [microsoft VibeVoice Open-Source Frontier Voice AI](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-10%20microsoft%20VibeVoice%20Open-Source%20Frontier%20Voice%20AI.md) ([원문](https://github.com/microsoft/VibeVoice)) | `Automatic-Speech-Recognition` `Speaker-Diarization` `Audio-Tokenization` `Model-Quantization` `Inference-Latency` `Speech-Generation` `AI-Safety` |
-| 2026-12-09 | [Get in losers, we’re building AI](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-04%20Get%20in%20losers%2C%20we%E2%80%99re%20building%20AI.md) ([원문](https://geohot.github.io/blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html)) | `AI-Safety` `AI-Governance` `AI-Capability-Diffusion` `AI-Training-Transparency` `GPU-Export-Controls` |
-| 2026-12-09 | [Chopin](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-09%20Chopin.md) ([원문](https://github.com/githubnext/chopin)) | `Human-Oversight` `AI-Agents` `Technical-Documentation` `Decision-Records` `Collaborative-Editing` `Access-Control` |
-| 2026-12-09 | [Designers aren't being replaced by AI. They're being replaced by colleagues with](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-09%20Designers%20aren't%20being%20replaced%20by%20AI.%20They're%20being%20replaced%20by%20colleagues%20with.md) ([원문](https://andybudd.com/archives/2026/11/designers-aren-t-being-replaced-by-ai-they-re-being-replaced-by-colleagues-with-ai)) | `AI-Assisted-Design` `Product-Design` `Product-Management` `Rapid-Prototyping` `User-Research` `Job-Displacement` |
-| 2026-12-09 | [Elon Musk «There’s a good probability» that we were created in the image of God](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-09%20Elon%20Musk%20%C2%ABThere%E2%80%99s%20a%20good%20probability%C2%BB%20that%20we%20were%20created%20in%20the%20image%20of%20God.md) ([원문](https://infovaticana.com/en/2026/12/04/elon-musk-theres-a-good-probability-that-we-were-created-in-the-image-of-god/)) | `Simulation-Hypothesis` `Christian-Theology` `Incarnation` `Imago-Dei` `Idolatry` `AI-Superintelligence` `Elon-Musk` |
-| 2026-12-09 | [Haru-4B 低遅延・多言語の全二重連続音声対話基盤モデル](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-09%20Haru-4B%20%E4%BD%8E%E9%81%85%E5%BB%B6%E3%83%BB%E5%A4%9A%E8%A8%80%E8%AA%9E%E3%81%AE%E5%85%A8%E4%BA%8C%E9%87%8D%E9%80%A3%E7%B6%9A%E9%9F%B3%E5%A3%B0%E5%AF%BE%E8%A9%B1%E5%9F%BA%E7%9B%A4%E3%83%A2%E3%83%87%E3%83%AB.md) ([원문](https://blog.higurashi.ai/melte/haru4b-ja/)) | `Spoken-Dialogue-Systems` `Full-Duplex-Communication` `Speech-Separation` `Speech-Generation` `Model-Distillation` `Inference-Latency` |
-| 2026-12-09 | [Projections](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-09%20Projections.md) ([원문](https://github.com/githubnext/projections)) | `Code-Visualization` `Program-Comprehension` `Repository-Analysis` `Software-Architecture` `Code-Review` `API-Compatibility` |
-| 2026-12-08 | [Bento - 소프트웨어를 분해하며 배우는 앱 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-08%20Bento%20-%20%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EB%A5%BC%20%EB%B6%84%ED%95%B4%ED%95%98%EB%A9%B0%20%EB%B0%B0%EC%9A%B0%EB%8A%94%20%EC%95%B1%20GeekNews.md) ([원문](https://news.hada.io/topic?id=38567)) | `Software-Architecture` `Code-Visualization` `Program-Comprehension` `Repository-Analysis` `System-Design` `Experiential-Learning` |
-| 2026-12-08 | [Flectar Mail](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-08%20Flectar%20Mail.md) ([원문](https://github.com/flectar/mail)) | `Rust` `Email-Clients` `WebView` `Memory-Optimization` `HTML-Rendering` `Attack-Surface` `OAuth` |
-| 2026-12-08 | [Sovereign Agents](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-08%20Sovereign%20Agents.md) ([원문](https://www.cnas.org/publications/reports/sovereign-agents)) | `AI-Agents` `AI-Safety` `Human-Oversight` `AI-Governance` `Decentralized-Infrastructure` `Threat-Intelligence-Sharing` `Computer-Worms` |
-| 2026-12-04 | [1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다 GeekNews](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-04%201%EB%85%84%EA%B0%84%20%EC%8B%9C%ED%96%89%EC%B0%A9%EC%98%A4%20%EB%81%9D%EC%97%90%20%EB%82%B4%20%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%20%EA%B3%B5%EC%9E%A5%EC%9D%B4%20%EB%A7%88%EC%B9%A8%EB%82%B4%20%EC%88%9C%EC%A1%B0%EB%A1%AD%EA%B2%8C%20%EB%8F%8C%EC%95%84%EA%B0%84%EB%8B%A4%20GeekNews.md) ([원문](https://news.hada.io/topic?id=38300)) | `Software-Factories` `AI-Agents` `Human-Oversight` `Kanban` `Infrastructure-as-Code` `Software-Testing` `Product-Metrics` |
+**[How we made our CI 3x faster](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20How%20we%20made%20our%20CI%203x%20faster.md)**<br>CI를 빠르게 만드는 가장 큰 효과는 도구를 바꾸는 것이 아니라, 시간이 어디에서 쓰이는지 측정하고 그 병목을 직접 없애는 데서 나온다.<br><sub>12.16 · [glass.ramp.com](https://glass.ramp.com/news/how-we-made-our-ci-3x-faster)</sub>
 
-<!-- graph:end -->
+**[Tear](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20Tear.md)**<br>tear는 실제 앱을 수천 가지 순서로 구동하면서 불변식을 검증하고, 실패를 최소 입력으로 줄인 뒤 리플레이 토큰으로 어떤 환경에서도 동일하게 재현할 수 있게 하는 버그 탐색 도구다.<br><sub>12.16 · [github.com](https://github.com/anomalyco/tear)</sub>
 
+**[Oxide의 기술 리뷰 방식](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-15%20Oxide%EC%9D%98%20%EA%B8%B0%EC%88%A0%20%EB%A6%AC%EB%B7%B0%20%EB%B0%A9%EC%8B%9D%20GeekNews.md)**<br>LLM으로 코드를 작성할수록 담당 엔지니어가 직접 읽고 이해하는 자기 리뷰가 더 중요해지며, 리뷰는 오류 찾기가 아니라 팀이 산출물에 대한 책임을 공유하게 만드는 과정이다.<br><sub>12.15 · [GeekNews](https://news.hada.io/topic?id=39021&utm_source=geeknews&utm_medium=rss&utm_campaign=news&ref=hackertab.dev)</sub>
+
+<details>
+<summary>2026년 12월에 읽은 나머지 13개</summary>
+
+- [The Amplification Gap](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-15%20The%20Amplification%20Gap.md) <sub>12.15</sub>
+- [Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-10%20Ask%20HN%20AI%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%8A%94%20%EB%8A%A5%EB%A0%A5%EC%9D%80%20%EB%B3%84%20%EC%9D%98%EB%AF%B8%EA%B0%80%20%EC%97%86%EC%9D%84%EA%B9%8C%EC%9A%94%20GeekNews.md) <sub>12.10</sub>
+- [microsoft VibeVoice Open-Source Frontier Voice AI](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-10%20microsoft%20VibeVoice%20Open-Source%20Frontier%20Voice%20AI.md) <sub>12.10</sub>
+- [Get in losers, we’re building AI](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-04%20Get%20in%20losers%2C%20we%E2%80%99re%20building%20AI.md) <sub>12.09</sub>
+- [Chopin](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-09%20Chopin.md) <sub>12.09</sub>
+- [Designers aren't being replaced by AI. They're being replaced by colleagues with](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-09%20Designers%20aren't%20being%20replaced%20by%20AI.%20They're%20being%20replaced%20by%20colleagues%20with.md) <sub>12.09</sub>
+- [Elon Musk «There’s a good probability» that we were created in the image of God](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-09%20Elon%20Musk%20%C2%ABThere%E2%80%99s%20a%20good%20probability%C2%BB%20that%20we%20were%20created%20in%20the%20image%20of%20God.md) <sub>12.09</sub>
+- [Haru-4B 低遅延・多言語の全二重連続音声対話基盤モデル](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-09%20Haru-4B%20%E4%BD%8E%E9%81%85%E5%BB%B6%E3%83%BB%E5%A4%9A%E8%A8%80%E8%AA%9E%E3%81%AE%E5%85%A8%E4%BA%8C%E9%87%8D%E9%80%A3%E7%B6%9A%E9%9F%B3%E5%A3%B0%E5%AF%BE%E8%A9%B1%E5%9F%BA%E7%9B%A4%E3%83%A2%E3%83%87%E3%83%AB.md) <sub>12.09</sub>
+- [Projections](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-09%20Projections.md) <sub>12.09</sub>
+- [Bento - 소프트웨어를 분해하며 배우는 앱](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-08%20Bento%20-%20%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EB%A5%BC%20%EB%B6%84%ED%95%B4%ED%95%98%EB%A9%B0%20%EB%B0%B0%EC%9A%B0%EB%8A%94%20%EC%95%B1%20GeekNews.md) <sub>12.08</sub>
+- [Flectar Mail](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-08%20Flectar%20Mail.md) <sub>12.08</sub>
+- [Sovereign Agents](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-08%20Sovereign%20Agents.md) <sub>12.08</sub>
+- [1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-04%201%EB%85%84%EA%B0%84%20%EC%8B%9C%ED%96%89%EC%B0%A9%EC%98%A4%20%EB%81%9D%EC%97%90%20%EB%82%B4%20%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%20%EA%B3%B5%EC%9E%A5%EC%9D%B4%20%EB%A7%88%EC%B9%A8%EB%82%B4%20%EC%88%9C%EC%A1%B0%EB%A1%AD%EA%B2%8C%20%EB%8F%8C%EC%95%84%EA%B0%84%EB%8B%A4%20GeekNews.md) <sub>12.04</sub>
+
+</details>
+
+<!-- notes:end -->
+
+---
+
+<sub>[ai-dual-translate](https://github.com/lilllee/ai-dual-translate)의 "Obsidian에 남기기"로 쌓는다.</sub>

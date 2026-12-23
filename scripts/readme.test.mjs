@@ -1,9 +1,11 @@
 // node --test scripts/readme.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, mkdirSync, writeFileSync, rmSync, readFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { chmodSync, mkdtempSync, mkdirSync, writeFileSync, rmSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { parseNote, collect, renderSection, updateReadme, write } from "./readme.mjs";
 
 const note = ({ url = "https://example.com/a", saved = "2026-12-04", summary = "요약이다.", heading = "한 줄" } = {}) =>
@@ -149,4 +151,30 @@ test("두 번 돌리면 두 번째에는 바뀌는 것이 없다", () => {
 
 test("노트가 없어도 만들어진다", () => {
   assert.ok(renderSection([]).includes("아직 남긴 글이 없다."));
+});
+
+// 훅은 실패해도 조용하다: README 가 커밋에서 빠져도 알 수 없으므로 진짜 저장소로 확인한다.
+test("커밋하면 README 가 그 커밋에 함께 들어간다", () => {
+  const here = (path) => readFileSync(join(fileURLToPath(import.meta.url), "..", "..", path), "utf8");
+  const root = vault({
+    "README.md": "# x\n",
+    ".gitattributes": here(".gitattributes"),
+    ".githooks/pre-commit": here(".githooks/pre-commit"),
+    "scripts/readme.mjs": here("scripts/readme.mjs"),
+  });
+  chmodSync(join(root, ".githooks", "pre-commit"), 0o755);
+  // 커밋하는 중에 이 테스트를 돌려도 바깥 저장소를 건드리지 않게 GIT_ 변수를 뺀다.
+  const env = Object.fromEntries(Object.entries(process.env).filter(([key]) => !key.startsWith("GIT_")));
+  const git = (...args) => execFileSync("git", ["-c", "user.name=t", "-c", "user.email=t@example.com", "-c", "commit.gpgsign=false", ...args], { cwd: root, env, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+  git("init", "-q");
+  git("add", "-A");
+  git("commit", "-q", "-m", "first");
+  git("config", "core.hooksPath", ".githooks");
+  mkdirSync(join(root, "읽은 글"));
+  writeFileSync(join(root, "읽은 글", "2026-12-04 새 글.md"), note());
+  git("add", "--", "읽은 글");
+  git("commit", "-q", "-m", "second");
+  assert.ok(git("show", "HEAD:README.md").includes("[새 글]"));
+  assert.equal(git("status", "--porcelain", "--", "README.md"), "");
+  drop(root);
 });

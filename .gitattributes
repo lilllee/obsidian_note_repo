@@ -1,5 +1,4 @@
 # 훅은 sh 가 읽는다: 줄 끝이 CRLF 로 바뀌면 돌지 않는다.
 .githooks/* text eol=lf
 # 스크립트가 만드는 파일은 LF 로 쓴다 (받을 때 CRLF 로 바뀌어 매번 달라 보이지 않게).
-assets/*.svg text eol=lf
 README.md text eol=lf
