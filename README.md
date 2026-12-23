@@ -2,13 +2,15 @@
 
 <!-- notes:start -->
 
-글 20개 · 마지막 2026-12-23
+글 21개 · 마지막 2026-12-23
 
 ### 최근 글
 
 **[개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80%20%EA%B8%B0%EC%88%A0%20%EB%AC%B8%EC%84%9C%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%A0%A4%EB%A9%B4%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%97%B0%EC%8A%B5%ED%95%B4%EC%95%BC%20%ED%95%A0%EA%B9%8C%EC%9A%94%20GeekNews.md)**<br>기술 문서를 잘 쓰기 위한 가장 확실한 지름길은 잘 쓴 문서를 많이 읽고, 그 문서가 왜 좋은지 구체적으로 분석하는 것이다.<br><sub>12.23 · [GeekNews](https://news.hada.io/topic?id=39464)</sub>
 
 **[JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20JetBrains%2C%20%E2%80%9C%EA%B8%B0%EC%A1%B4%20IDE%EB%8A%94%20%EC%82%AC%EB%9D%BC%EC%A7%80%EA%B3%A0%20%EC%9E%88%EB%8B%A4%E2%80%9D%20%E2%80%94%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%ED%86%B5%ED%95%A9%20%EA%B0%9C%EB%B0%9C%20%ED%99%98%EA%B2%BD%20Focus%EC%99%80%20GeekNews.md)**<br>JetBrains가 IDE를 에디터\+플러그인 구조로 재편하고 코드 분석 엔진을 AI 에이전트에 직접 노출시키려 하지만, 정식 출시와 가격 모두 미정이며 기존 IDE의 서비스 종료 계획은 없다.<br><sub>12.23 · [GeekNews](https://news.hada.io/topic?id=39547)</sub>
+
+**[kr-career-skill - 채용 사이트 270 여곳의 공고 검색과 기업분석 및 자소서](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20kr-career-skill%20-%20%EC%B1%84%EC%9A%A9%20%EC%82%AC%EC%9D%B4%ED%8A%B8%20270%20%EC%97%AC%EA%B3%B3%EC%9D%98%20%EA%B3%B5%EA%B3%A0%20%EA%B2%80%EC%83%89%EA%B3%BC%20%EA%B8%B0%EC%97%85%EB%B6%84%EC%84%9D%20%EB%B0%8F%20%EC%9E%90%EC%86%8C%EC%84%9C%20GeekNews.md)**<br>구직 준비의 병목은 '지원'이 아니라 공고 탐색과 초안 작성에 있으며, 이 두 단계를 에이전트에 위임하는 것이 이 스킬의 핵심이다.<br><sub>12.23 · [GeekNews](https://news.hada.io/topic?id=37079)</sub>
 
 **[It’s already too late](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-22%20It%E2%80%99s%20already%20too%20late.md)**<br>AI가 디지털 작업의 비용을 0으로 만들고 있어, 지식재산권과 IP 중심 비즈니스 모델은 되돌릴 수 없이 무너지고 있다.<br><sub>12.22 · [geohot.github.io](https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html)</sub>
 
@@ -18,11 +20,10 @@
 
 **[Tear](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20Tear.md)**<br>tear는 실제 앱을 수천 가지 순서로 구동하면서 불변식을 검증하고, 실패를 최소 입력으로 줄인 뒤 리플레이 토큰으로 어떤 환경에서도 동일하게 재현할 수 있게 하는 버그 탐색 도구다.<br><sub>12.16 · [github.com](https://github.com/anomalyco/tear)</sub>
 
-**[Oxide의 기술 리뷰 방식](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-15%20Oxide%EC%9D%98%20%EA%B8%B0%EC%88%A0%20%EB%A6%AC%EB%B7%B0%20%EB%B0%A9%EC%8B%9D%20GeekNews.md)**<br>LLM으로 코드를 작성할수록 담당 엔지니어가 직접 읽고 이해하는 자기 리뷰가 더 중요해지며, 리뷰는 오류 찾기가 아니라 팀이 산출물에 대한 책임을 공유하게 만드는 과정이다.<br><sub>12.15 · [GeekNews](https://news.hada.io/topic?id=39021&utm_source=geeknews&utm_medium=rss&utm_campaign=news&ref=hackertab.dev)</sub>
-
 <details>
-<summary>2026년 12월에 읽은 나머지 13개</summary>
+<summary>2026년 12월에 읽은 나머지 14개</summary>
 
+- [Oxide의 기술 리뷰 방식](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-15%20Oxide%EC%9D%98%20%EA%B8%B0%EC%88%A0%20%EB%A6%AC%EB%B7%B0%20%EB%B0%A9%EC%8B%9D%20GeekNews.md) <sub>12.15</sub>
 - [The Amplification Gap](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-15%20The%20Amplification%20Gap.md) <sub>12.15</sub>
 - [Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-10%20Ask%20HN%20AI%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%8A%94%20%EB%8A%A5%EB%A0%A5%EC%9D%80%20%EB%B3%84%20%EC%9D%98%EB%AF%B8%EA%B0%80%20%EC%97%86%EC%9D%84%EA%B9%8C%EC%9A%94%20GeekNews.md) <sub>12.10</sub>
 - [microsoft VibeVoice Open-Source Frontier Voice AI](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-10%20microsoft%20VibeVoice%20Open-Source%20Frontier%20Voice%20AI.md) <sub>12.10</sub>
