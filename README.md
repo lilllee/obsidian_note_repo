@@ -2,11 +2,17 @@
 
 <!-- notes:start -->
 
-글 21개 · 마지막 2026-12-23
+글 24개 · 마지막 2026-12-30
 
 ### 최근 글
 
+**[🌅 Horizon](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-30%20%F0%9F%8C%85%20Horizon.md)**<br>Horizon은 RSS·Hacker News·Reddit 등 여러 소스를 수집한 뒤, 콘텐츠 종류별로 편집 규칙\(profit\)을 적용해 0–10점 루브릭으로 필터링·중복제거·할당량조정을 거친 개인화 데일리 브리핑을 생성하는 오픈소스 파이프라인이다.<br><sub>12.30 · [github.com](https://github.com/Thysrael/Horizon)</sub>
+
 **[개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80%20%EA%B8%B0%EC%88%A0%20%EB%AC%B8%EC%84%9C%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%A0%A4%EB%A9%B4%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%97%B0%EC%8A%B5%ED%95%B4%EC%95%BC%20%ED%95%A0%EA%B9%8C%EC%9A%94%20GeekNews.md)**<br>기술 문서를 잘 쓰기 위한 가장 확실한 지름길은 잘 쓴 문서를 많이 읽고, 그 문서가 왜 좋은지 구체적으로 분석하는 것이다.<br><sub>12.23 · [GeekNews](https://news.hada.io/topic?id=39464)</sub>
+
+**[성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20%EC%84%B1%EA%B3%BC%EB%8A%94%20%EA%B7%B8%EB%8C%80%EB%A1%9C%EC%9D%B8%EB%8D%B0%20%EB%B3%B4%EB%9E%8C%EC%9D%B4%20%EC%82%AC%EB%9D%BC%EC%A1%8C%EB%8B%A4%EB%A9%B4%2C%20%EB%B2%88%EC%95%84%EC%9B%83%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%9D%BC%20%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%95%84%EC%9B%83%EC%9D%BC%20%EC%88%98%EB%8F%84.md)**<br>성과가 유지되면서도 보람이 사라지는 상태는 번아웃이 아니라 러스트아웃\(rustout\)일 수 있으며, 휴식보다 호기심을 되살릴 새로운 도전이 필요하다.<br><sub>12.23 · [GeekNews](https://news.hada.io/topic?id=39541&utm_source=geeknews&utm_medium=rss&utm_campaign=news&ref=hackertab.dev)</sub>
+
+**[Hunger beats tenure Advice for junior engineers](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20Hunger%20beats%20tenure%20Advice%20for%20junior%20engineers.md)**<br>AI가 실행을 싸게 만들었기 때문에, 이제 주니어 엔지니어는 코딩 실력이나 경력이 아니라 ambitious한 아이디어와 작동하는 프로토타입으로 조직에서 영향력을 만들 수 있다.<br><sub>12.23 · [felixrieseberg.com](https://felixrieseberg.com/hunger-beats-tenure-advice-for-junior-engineers/)</sub>
 
 **[JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20JetBrains%2C%20%E2%80%9C%EA%B8%B0%EC%A1%B4%20IDE%EB%8A%94%20%EC%82%AC%EB%9D%BC%EC%A7%80%EA%B3%A0%20%EC%9E%88%EB%8B%A4%E2%80%9D%20%E2%80%94%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%ED%86%B5%ED%95%A9%20%EA%B0%9C%EB%B0%9C%20%ED%99%98%EA%B2%BD%20Focus%EC%99%80%20GeekNews.md)**<br>JetBrains가 IDE를 에디터\+플러그인 구조로 재편하고 코드 분석 엔진을 AI 에이전트에 직접 노출시키려 하지만, 정식 출시와 가격 모두 미정이며 기존 IDE의 서비스 종료 계획은 없다.<br><sub>12.23 · [GeekNews](https://news.hada.io/topic?id=39547)</sub>
 
@@ -14,15 +20,12 @@
 
 **[It’s already too late](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-22%20It%E2%80%99s%20already%20too%20late.md)**<br>AI가 디지털 작업의 비용을 0으로 만들고 있어, 지식재산권과 IP 중심 비즈니스 모델은 되돌릴 수 없이 무너지고 있다.<br><sub>12.22 · [geohot.github.io](https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html)</sub>
 
-**[AI 시대에 WebAssembly를 다시 주목해야 하는 이유](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20AI%20%EC%8B%9C%EB%8C%80%EC%97%90%20WebAssembly%EB%A5%BC%20%EB%8B%A4%EC%8B%9C%20%EC%A3%BC%EB%AA%A9%ED%95%B4%EC%95%BC%20%ED%95%98%EB%8A%94%20%EC%9D%B4%EC%9C%A0%20GeekNews.md)**<br>AI가 WebAssembly의 개발 비용과 툴체인 복잡성을 낮추면서, 동시에 에이전트가 생성한 코드를 격리 실행할 샌드박스로 Wasm의 수요가 커지고 있다.<br><sub>12.16 · [GeekNews](https://news.hada.io/topic?id=39060)</sub>
-
-**[How we made our CI 3x faster](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20How%20we%20made%20our%20CI%203x%20faster.md)**<br>CI를 빠르게 만드는 가장 큰 효과는 도구를 바꾸는 것이 아니라, 시간이 어디에서 쓰이는지 측정하고 그 병목을 직접 없애는 데서 나온다.<br><sub>12.16 · [glass.ramp.com](https://glass.ramp.com/news/how-we-made-our-ci-3x-faster)</sub>
-
-**[Tear](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20Tear.md)**<br>tear는 실제 앱을 수천 가지 순서로 구동하면서 불변식을 검증하고, 실패를 최소 입력으로 줄인 뒤 리플레이 토큰으로 어떤 환경에서도 동일하게 재현할 수 있게 하는 버그 탐색 도구다.<br><sub>12.16 · [github.com](https://github.com/anomalyco/tear)</sub>
-
 <details>
-<summary>2026년 12월에 읽은 나머지 14개</summary>
+<summary>2026년 12월에 읽은 나머지 17개</summary>
 
+- [AI 시대에 WebAssembly를 다시 주목해야 하는 이유](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20AI%20%EC%8B%9C%EB%8C%80%EC%97%90%20WebAssembly%EB%A5%BC%20%EB%8B%A4%EC%8B%9C%20%EC%A3%BC%EB%AA%A9%ED%95%B4%EC%95%BC%20%ED%95%98%EB%8A%94%20%EC%9D%B4%EC%9C%A0%20GeekNews.md) <sub>12.16</sub>
+- [How we made our CI 3x faster](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20How%20we%20made%20our%20CI%203x%20faster.md) <sub>12.16</sub>
+- [Tear](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20Tear.md) <sub>12.16</sub>
 - [Oxide의 기술 리뷰 방식](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-15%20Oxide%EC%9D%98%20%EA%B8%B0%EC%88%A0%20%EB%A6%AC%EB%B7%B0%20%EB%B0%A9%EC%8B%9D%20GeekNews.md) <sub>12.15</sub>
 - [The Amplification Gap](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-15%20The%20Amplification%20Gap.md) <sub>12.15</sub>
 - [Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-10%20Ask%20HN%20AI%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%8A%94%20%EB%8A%A5%EB%A0%A5%EC%9D%80%20%EB%B3%84%20%EC%9D%98%EB%AF%B8%EA%B0%80%20%EC%97%86%EC%9D%84%EA%B9%8C%EC%9A%94%20GeekNews.md) <sub>12.10</sub>
