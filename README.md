@@ -2,13 +2,15 @@
 
 <!-- notes:start -->
 
-글 28개 · 마지막 2026-12-31
+글 29개 · 마지막 2026-12-31
 
 ### 최근 글
 
 **[The great de-skilling of tech workers](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-31%20The%20great%20de-skilling%20of%20tech%20workers.md)**<br>AI 에이전트 코딩이 만연해지면서 개발자의 기술이 빠르게 퇴화하고 있으며, 그 대가로 소프트웨어의 내구성·보안·유지보수가 전반적으로 나빠지고 있다.<br><sub>12.31 · [johncodes.com](https://johncodes.com/archive/2026/12-29-im-angry/)</sub>
 
 **[USG Follow-Up Joint Statement on Post Quantum Cryptography](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-31%20USG%20Follow-Up%20Joint%20Statement%20on%20Post%20Quantum%20Cryptography.md)**<br>미국 정부가 P-256, Ed25519 같은 널리 쓰이는 타원곡선 알고리즘까지 PQC로 조기 전환하라고 공식 권고했다.<br><sub>12.31 · [nist.gov](https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography)</sub>
+
+**[Why is everyone excited to be unemployed](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-31%20Why%20is%20everyone%20excited%20to%20be%20unemployed.md)**<br>LLM 코딩 도구의 확산은 개발자의 협상력을 없애고 소프트웨어 산업을 "돈을 벌기에 충분히 좋은 코드"로 하향 평준화하는 방향이며, 저자는 이것이 우연한 기술 변화가 아니라 자본의 이익 극대화 논리가 따라가는 경로라고 본다.<br><sub>12.31 · [foal.neocities.org](https://foal.neocities.org/post/llm_programming)</sub>
 
 **[🌅 Horizon](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-30%20%F0%9F%8C%85%20Horizon.md)**<br>Horizon은 RSS·Hacker News·Reddit 등 여러 소스를 수집한 뒤, 콘텐츠 종류별로 편집 규칙\(profit\)을 적용해 0–10점 루브릭으로 필터링·중복제거·할당량조정을 거친 개인화 데일리 브리핑을 생성하는 오픈소스 파이프라인이다.<br><sub>12.30 · [github.com](https://github.com/Thysrael/Horizon)</sub>
 
@@ -18,11 +20,10 @@
 
 **[개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80%20%EA%B8%B0%EC%88%A0%20%EB%AC%B8%EC%84%9C%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%A0%A4%EB%A9%B4%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%97%B0%EC%8A%B5%ED%95%B4%EC%95%BC%20%ED%95%A0%EA%B9%8C%EC%9A%94%20GeekNews.md)**<br>기술 문서를 잘 쓰기 위한 가장 확실한 지름길은 잘 쓴 문서를 많이 읽고, 그 문서가 왜 좋은지 구체적으로 분석하는 것이다.<br><sub>12.23 · [GeekNews](https://news.hada.io/topic?id=39464)</sub>
 
-**[성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20%EC%84%B1%EA%B3%BC%EB%8A%94%20%EA%B7%B8%EB%8C%80%EB%A1%9C%EC%9D%B8%EB%8D%B0%20%EB%B3%B4%EB%9E%8C%EC%9D%B4%20%EC%82%AC%EB%9D%BC%EC%A1%8C%EB%8B%A4%EB%A9%B4%2C%20%EB%B2%88%EC%95%84%EC%9B%83%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%9D%BC%20%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%95%84%EC%9B%83%EC%9D%BC%20%EC%88%98%EB%8F%84.md)**<br>성과가 유지되면서도 보람이 사라지는 상태는 번아웃이 아니라 러스트아웃\(rustout\)일 수 있으며, 휴식보다 호기심을 되살릴 새로운 도전이 필요하다.<br><sub>12.23 · [GeekNews](https://news.hada.io/topic?id=39541&utm_source=geeknews&utm_medium=rss&utm_campaign=news&ref=hackertab.dev)</sub>
-
 <details>
-<summary>2026년 12월에 읽은 나머지 21개</summary>
+<summary>2026년 12월에 읽은 나머지 22개</summary>
 
+- [성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20%EC%84%B1%EA%B3%BC%EB%8A%94%20%EA%B7%B8%EB%8C%80%EB%A1%9C%EC%9D%B8%EB%8D%B0%20%EB%B3%B4%EB%9E%8C%EC%9D%B4%20%EC%82%AC%EB%9D%BC%EC%A1%8C%EB%8B%A4%EB%A9%B4%2C%20%EB%B2%88%EC%95%84%EC%9B%83%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%9D%BC%20%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%95%84%EC%9B%83%EC%9D%BC%20%EC%88%98%EB%8F%84.md) <sub>12.23</sub>
 - [Hunger beats tenure Advice for junior engineers](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20Hunger%20beats%20tenure%20Advice%20for%20junior%20engineers.md) <sub>12.23</sub>
 - [JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20JetBrains%2C%20%E2%80%9C%EA%B8%B0%EC%A1%B4%20IDE%EB%8A%94%20%EC%82%AC%EB%9D%BC%EC%A7%80%EA%B3%A0%20%EC%9E%88%EB%8B%A4%E2%80%9D%20%E2%80%94%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%ED%86%B5%ED%95%A9%20%EA%B0%9C%EB%B0%9C%20%ED%99%98%EA%B2%BD%20Focus%EC%99%80%20GeekNews.md) <sub>12.23</sub>
 - [kr-career-skill - 채용 사이트 270 여곳의 공고 검색과 기업분석 및 자소서](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20kr-career-skill%20-%20%EC%B1%84%EC%9A%A9%20%EC%82%AC%EC%9D%B4%ED%8A%B8%20270%20%EC%97%AC%EA%B3%B3%EC%9D%98%20%EA%B3%B5%EA%B3%A0%20%EA%B2%80%EC%83%89%EA%B3%BC%20%EA%B8%B0%EC%97%85%EB%B6%84%EC%84%9D%20%EB%B0%8F%20%EC%9E%90%EC%86%8C%EC%84%9C%20GeekNews.md) <sub>12.23</sub>
