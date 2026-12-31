@@ -2,9 +2,11 @@
 
 <!-- notes:start -->
 
-글 26개 · 마지막 2026-12-30
+글 27개 · 마지막 2026-12-31
 
 ### 최근 글
+
+**[The great de-skilling of tech workers](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-31%20The%20great%20de-skilling%20of%20tech%20workers.md)**<br>AI 에이전트 코딩이 만연해지면서 개발자의 기술이 빠르게 퇴화하고 있으며, 그 대가로 소프트웨어의 내구성·보안·유지보수가 전반적으로 나빠지고 있다.<br><sub>12.31 · [johncodes.com](https://johncodes.com/archive/2026/12-29-im-angry/)</sub>
 
 **[🌅 Horizon](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-30%20%F0%9F%8C%85%20Horizon.md)**<br>Horizon은 RSS·Hacker News·Reddit 등 여러 소스를 수집한 뒤, 콘텐츠 종류별로 편집 규칙\(profit\)을 적용해 0–10점 루브릭으로 필터링·중복제거·할당량조정을 거친 개인화 데일리 브리핑을 생성하는 오픈소스 파이프라인이다.<br><sub>12.30 · [github.com](https://github.com/Thysrael/Horizon)</sub>
 
@@ -18,11 +20,10 @@
 
 **[Hunger beats tenure Advice for junior engineers](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20Hunger%20beats%20tenure%20Advice%20for%20junior%20engineers.md)**<br>AI가 실행을 싸게 만들었기 때문에, 이제 주니어 엔지니어는 코딩 실력이나 경력이 아니라 ambitious한 아이디어와 작동하는 프로토타입으로 조직에서 영향력을 만들 수 있다.<br><sub>12.23 · [felixrieseberg.com](https://felixrieseberg.com/hunger-beats-tenure-advice-for-junior-engineers/)</sub>
 
-**[JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20JetBrains%2C%20%E2%80%9C%EA%B8%B0%EC%A1%B4%20IDE%EB%8A%94%20%EC%82%AC%EB%9D%BC%EC%A7%80%EA%B3%A0%20%EC%9E%88%EB%8B%A4%E2%80%9D%20%E2%80%94%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%ED%86%B5%ED%95%A9%20%EA%B0%9C%EB%B0%9C%20%ED%99%98%EA%B2%BD%20Focus%EC%99%80%20GeekNews.md)**<br>JetBrains가 IDE를 에디터\+플러그인 구조로 재편하고 코드 분석 엔진을 AI 에이전트에 직접 노출시키려 하지만, 정식 출시와 가격 모두 미정이며 기존 IDE의 서비스 종료 계획은 없다.<br><sub>12.23 · [GeekNews](https://news.hada.io/topic?id=39547)</sub>
-
 <details>
-<summary>2026년 12월에 읽은 나머지 19개</summary>
+<summary>2026년 12월에 읽은 나머지 20개</summary>
 
+- [JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20JetBrains%2C%20%E2%80%9C%EA%B8%B0%EC%A1%B4%20IDE%EB%8A%94%20%EC%82%AC%EB%9D%BC%EC%A7%80%EA%B3%A0%20%EC%9E%88%EB%8B%A4%E2%80%9D%20%E2%80%94%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%ED%86%B5%ED%95%A9%20%EA%B0%9C%EB%B0%9C%20%ED%99%98%EA%B2%BD%20Focus%EC%99%80%20GeekNews.md) <sub>12.23</sub>
 - [kr-career-skill - 채용 사이트 270 여곳의 공고 검색과 기업분석 및 자소서](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20kr-career-skill%20-%20%EC%B1%84%EC%9A%A9%20%EC%82%AC%EC%9D%B4%ED%8A%B8%20270%20%EC%97%AC%EA%B3%B3%EC%9D%98%20%EA%B3%B5%EA%B3%A0%20%EA%B2%80%EC%83%89%EA%B3%BC%20%EA%B8%B0%EC%97%85%EB%B6%84%EC%84%9D%20%EB%B0%8F%20%EC%9E%90%EC%86%8C%EC%84%9C%20GeekNews.md) <sub>12.23</sub>
 - [It’s already too late](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-22%20It%E2%80%99s%20already%20too%20late.md) <sub>12.22</sub>
 - [AI 시대에 WebAssembly를 다시 주목해야 하는 이유](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-16%20AI%20%EC%8B%9C%EB%8C%80%EC%97%90%20WebAssembly%EB%A5%BC%20%EB%8B%A4%EC%8B%9C%20%EC%A3%BC%EB%AA%A9%ED%95%B4%EC%95%BC%20%ED%95%98%EB%8A%94%20%EC%9D%B4%EC%9C%A0%20GeekNews.md) <sub>12.16</sub>
