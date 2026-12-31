@@ -42,8 +42,10 @@ function publicTags(text) {
   const at = head.findIndex((line) => /^["']?tags["']?\s*:/i.test(line));
   if (at < 0) return [];
   const inline = head[at].slice(head[at].indexOf(":") + 1).trim();
-  const values = inline ? inline.replace(/^\[(.*)\]$/, "$1").split(",") : [];
-  for (let i = at + 1; !inline && /^\s*-\s/.test(head[i] ?? ""); i++) values.push(head[i].replace(/^\s*-\s+/, ""));
+  const below = head.slice(at + 1);
+  const end = below.findIndex((line) => !/^\s*-\s/.test(line));
+  const listed = end < 0 ? below : below.slice(0, end);
+  const values = inline ? inline.replace(/^\[(.*)\]$/, "$1").split(",") : listed.map((line) => line.replace(/^\s*-\s+/, ""));
   return [...new Set(values.map((value) => value.trim().replace(/^(["'])(.*)\1$/, "$2")).filter((value) => PUBLIC_TAG.test(value)))];
 }
 

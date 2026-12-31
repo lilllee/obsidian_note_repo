@@ -1,7 +1,6 @@
 // 노트의 "관련 글" 절에 있는 [[이름]] 을 [이름](이름.md) 으로 바꾼다. 앞의 것은 Obsidian 만 링크로 알아보고, 뒤의 것은 GitHub 도 알아본다.
 //   node scripts/links.mjs            "읽은 글" 의 모든 노트
-//   node scripts/links.mjs --staged   커밋에 올린 노트만 바꾸고 다시 올린다 (.githooks/pre-commit)
-import { execFileSync } from "node:child_process";
+//   node scripts/links.mjs --staged   git status 의 출력을 받아 커밋에 올린 노트만 바꾸고, 바꾼 노트의 이름을 내보낸다 (.githooks/pre-commit)
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -21,7 +20,7 @@ export function linkRelated(text, exists) {
   const limit = original < 0 ? lines.length : original;
   const start = lines.findIndex((line, index) => index < limit && RELATED.test(line));
   if (start < 0) return text;
-  const next = lines.findIndex((line, index) => index > start && index < limit && /^## /.test(line));
+  const next = lines.findIndex((line, index) => index > start && index < limit && line.startsWith("## "));
   const end = next < 0 ? limit : next;
 
   // 같은 글을 다시 남기면 확장은 새 [[이름]] 을 쓰고, 우리가 바꿔 둔 옛 줄은 사용자의 글로 보고 남긴다: 겹치는 옛 줄만 뺀다.
@@ -46,18 +45,23 @@ function convert(path) {
   return after !== before;
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const git = (...args) => execFileSync("git", args, { cwd: ROOT, encoding: "utf8" });
-  const names = (...args) => git("diff", "--name-only", "-z", ...args, "--", FOLDER).split("\0").filter((name) => /\.md$/i.test(name));
-  const staged = process.argv.includes("--staged");
-  let files;
-  if (staged) {
-    const editing = new Set(names()); // 올린 뒤에 더 고친 노트: 다시 올리면 올리지 않은 글까지 커밋된다
-    files = names("--cached", "--diff-filter=ACMR").filter((name) => !editing.has(name));
-  } else {
-    files = readdirSync(join(ROOT, FOLDER)).filter((name) => /\.md$/i.test(name)).map((name) => `${FOLDER}/${name}`);
+// git status --porcelain -z 의 출력에서 커밋에 올린 노트. 올린 뒤에 더 고친 노트는 뺀다: 다시 올리면 올리지 않은 글까지 커밋된다.
+export function stagedNotes(status) {
+  const entries = status.split("\0");
+  const names = [];
+  for (let i = 0; i < entries.length; i++) {
+    const [index, tree] = entries[i];
+    const name = entries[i].slice(3);
+    if (/[RC]/.test(index)) i++; // 이름을 바꾼 것은 옛 이름이 다음 칸에 온다
+    if (/[ACMR]/.test(index) && tree === " " && /\.md$/i.test(name)) names.push(name);
   }
+  return names;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const staged = process.argv.includes("--staged");
+  const files = staged ? stagedNotes(readFileSync(0, "utf8")) : readdirSync(join(ROOT, FOLDER)).filter((name) => /\.md$/i.test(name)).map((name) => `${FOLDER}/${name}`);
   const changed = files.filter((name) => convert(join(ROOT, name)));
-  if (staged && changed.length > 0) git("add", "--", ...changed);
-  if (!staged || changed.length > 0) console.log(`links: 노트 ${changed.length}개의 관련 글을 링크로 바꿨다`);
+  if (staged) process.stdout.write(changed.map((name) => `${name}\0`).join(""));
+  if (!staged || changed.length > 0) console.error(`links: 노트 ${changed.length}개의 관련 글을 링크로 바꿨다`);
 }

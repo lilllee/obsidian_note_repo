@@ -6,7 +6,7 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } f
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { linkRelated } from "./links.mjs";
+import { linkRelated, stagedNotes } from "./links.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const note = (related, { heading = "관련 글", original = "본문" } = {}) => `---\nurl: "https://example.com/a"\nsaved: 2026-12-31\n---\n## 한 줄\n\n요약이다.\n\n## ${heading}\n\n${related}\n\n## 원문\n\n${original}\n`;
@@ -47,6 +47,12 @@ test("두 번 돌려도 같고, 줄 끝(CRLF)과 BOM 을 지킨다", () => {
   assert.equal(linkRelated(once, all), once);
   const crlf = `\uFEFF${note("- [[A]] (X)").replace(/\n/g, "\r\n")}`;
   assert.equal(linkRelated(crlf, all), `\uFEFF${note("- [A](A.md) (X)").replace(/\n/g, "\r\n")}`);
+});
+
+test("올린 노트만 고른다: 새 글, 고친 글, 이름을 바꾼 글. 지운 글과 올린 뒤 더 고친 글은 뺀다", () => {
+  const status = ["A  읽은 글/새.md", "M  읽은 글/고친.md", "R  읽은 글/새 이름.md", "읽은 글/M  옛 이름.md", "MM 읽은 글/일부만.md", "AM 읽은 글/더 쓴.md", " M 읽은 글/안 올린.md", "D  읽은 글/지운.md", "?? 읽은 글/모르는.md", "A  읽은 글/그림.png", ""].join("\0");
+  assert.deepEqual(stagedNotes(status), ["읽은 글/새.md", "읽은 글/고친.md", "읽은 글/새 이름.md"]);
+  assert.deepEqual(stagedNotes(""), []);
 });
 
 test("커밋할 때: 올린 노트만 바꿔 함께 커밋하고, 일부만 올린 노트는 건드리지 않는다", () => {

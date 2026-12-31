@@ -5,7 +5,9 @@
 # 이 저장소를 새로 받았으면 한 번:  git config core.hooksPath .githooks
 
 command -v node >/dev/null 2>&1 || { echo "readme: node 가 없어 목록과 링크를 건너뜁니다" >&2; exit 0; }
-node scripts/links.mjs --staged || echo "links: 관련 글을 링크로 바꾸지 못했습니다. 그대로 커밋합니다" >&2
+git --no-optional-locks status --porcelain -z -- "읽은 글" |
+  { node scripts/links.mjs --staged || echo "links: 관련 글을 링크로 바꾸지 못했습니다. 그대로 커밋합니다" >&2; } |
+  xargs -0 -r git --literal-pathspecs add -- || echo "links: 바꾼 노트를 커밋에 올리지 못했습니다" >&2
 node scripts/readme.mjs || { echo "readme: 목록을 만들지 못했습니다. 그대로 커밋합니다" >&2; exit 0; }
 git add -- README.md || echo "readme: README 를 커밋에 올리지 못했습니다" >&2
 exit 0
