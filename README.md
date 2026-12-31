@@ -2,9 +2,11 @@
 
 <!-- notes:start -->
 
-글 29개 · 마지막 2026-12-31
+글 30개 · 마지막 2026-12-31
 
 ### 최근 글
+
+**[서울대 연구팀이 Claude를 떠나는 이유 - 오픈소스를 활용하면서 연구를 제한하는 Ant](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-31%20%EC%84%9C%EC%9A%B8%EB%8C%80%20%EC%97%B0%EA%B5%AC%ED%8C%80%EC%9D%B4%20Claude%EB%A5%BC%20%EB%96%A0%EB%82%98%EB%8A%94%20%EC%9D%B4%EC%9C%A0%20-%20%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%98%EB%A9%B4%EC%84%9C%20%EC%97%B0%EA%B5%AC%EB%A5%BC%20%EC%A0%9C%ED%95%9C%ED%95%98%EB%8A%94%20Ant%20GeekNews.md)**<br>오픈소스로 성장한 AI 기업이 정작 그 오픈소스를 만든 연구자들의 활용은 제한하면서 같은 분야에서 직접 연구하는 구조가, 서울대 연구팀의 신뢰 붕괴를 낳았다.<br><sub>12.31 · [GeekNews](https://news.hada.io/topic?id=39840)</sub>
 
 **[The great de-skilling of tech workers](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-31%20The%20great%20de-skilling%20of%20tech%20workers.md)**<br>AI 에이전트 코딩이 만연해지면서 개발자의 기술이 빠르게 퇴화하고 있으며, 그 대가로 소프트웨어의 내구성·보안·유지보수가 전반적으로 나빠지고 있다.<br><sub>12.31 · [johncodes.com](https://johncodes.com/archive/2026/12-29-im-angry/)</sub>
 
@@ -18,11 +20,10 @@
 
 **[The next wave of software innovation will come from removing layers](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-30%20The%20next%20wave%20of%20software%20innovation%20will%20come%20from%20removing%20layers.md)**<br>AI 에이전트 덕분에 추상화 레이어를 제거하는 비용이 크게 낮아지면서, 소프트웨어의 다음 혁신 물결이 레이어를 더하는 것이 아니라 제거하는 쪽에서 올 것이다.<br><sub>12.30 · [serce.me](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)</sub>
 
-**[개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80%20%EA%B8%B0%EC%88%A0%20%EB%AC%B8%EC%84%9C%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%A0%A4%EB%A9%B4%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%97%B0%EC%8A%B5%ED%95%B4%EC%95%BC%20%ED%95%A0%EA%B9%8C%EC%9A%94%20GeekNews.md)**<br>기술 문서를 잘 쓰기 위한 가장 확실한 지름길은 잘 쓴 문서를 많이 읽고, 그 문서가 왜 좋은지 구체적으로 분석하는 것이다.<br><sub>12.23 · [GeekNews](https://news.hada.io/topic?id=39464)</sub>
-
 <details>
-<summary>2026년 12월에 읽은 나머지 22개</summary>
+<summary>2026년 12월에 읽은 나머지 23개</summary>
 
+- [개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80%20%EA%B8%B0%EC%88%A0%20%EB%AC%B8%EC%84%9C%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%A0%A4%EB%A9%B4%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%97%B0%EC%8A%B5%ED%95%B4%EC%95%BC%20%ED%95%A0%EA%B9%8C%EC%9A%94%20GeekNews.md) <sub>12.23</sub>
 - [성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20%EC%84%B1%EA%B3%BC%EB%8A%94%20%EA%B7%B8%EB%8C%80%EB%A1%9C%EC%9D%B8%EB%8D%B0%20%EB%B3%B4%EB%9E%8C%EC%9D%B4%20%EC%82%AC%EB%9D%BC%EC%A1%8C%EB%8B%A4%EB%A9%B4%2C%20%EB%B2%88%EC%95%84%EC%9B%83%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%9D%BC%20%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%95%84%EC%9B%83%EC%9D%BC%20%EC%88%98%EB%8F%84.md) <sub>12.23</sub>
 - [Hunger beats tenure Advice for junior engineers](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20Hunger%20beats%20tenure%20Advice%20for%20junior%20engineers.md) <sub>12.23</sub>
 - [JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와](%EC%9D%BD%EC%9D%80%20%EA%B8%80/2026-12-23%20JetBrains%2C%20%E2%80%9C%EA%B8%B0%EC%A1%B4%20IDE%EB%8A%94%20%EC%82%AC%EB%9D%BC%EC%A7%80%EA%B3%A0%20%EC%9E%88%EB%8B%A4%E2%80%9D%20%E2%80%94%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%ED%86%B5%ED%95%A9%20%EA%B0%9C%EB%B0%9C%20%ED%99%98%EA%B2%BD%20Focus%EC%99%80%20GeekNews.md) <sub>12.23</sub>
