@@ -25,7 +25,7 @@ tags:
 
 ## 관련 글
 
-- [[2026-12-08 Bento - 소프트웨어를 분해하며 배우는 앱 GeekNews]] (Code-Visualization, Program-Comprehension, Repository-Analysis, Software-Architecture)
+- [2026-12-08 Bento - 소프트웨어를 분해하며 배우는 앱 GeekNews](2026-12-08%20Bento%20-%20%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EB%A5%BC%20%EB%B6%84%ED%95%B4%ED%95%98%EB%A9%B0%20%EB%B0%B0%EC%9A%B0%EB%8A%94%20%EC%95%B1%20GeekNews.md) (Code-Visualization, Program-Comprehension, Repository-Analysis, Software-Architecture)
 
 ## 원문
 

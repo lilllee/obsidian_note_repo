@@ -25,7 +25,7 @@ AI 안전에서 저자가 더 경계하는 것은 AI가 인간의 통제를 벗�
 
 ## 관련 글
 
-- [[2026-12-08 Sovereign Agents]] (AI-Safety, AI-Governance)
+- [2026-12-08 Sovereign Agents](2026-12-08%20Sovereign%20Agents.md) (AI-Safety, AI-Governance)
 
 ## 원문
 

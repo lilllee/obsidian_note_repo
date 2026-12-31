@@ -26,9 +26,9 @@ tags:
 
 ## 관련 글
 
-- [[2026-12-09 Haru-4B 低遅延・多言語の全二重連続音声対話基盤モデル]] (Inference-Latency, Speech-Generation)
-- [[2026-12-08 Sovereign Agents]] (AI-Safety)
-- [[2026-12-04 Get in losers, we’re building AI]] (AI-Safety)
+- [2026-12-09 Haru-4B 低遅延・多言語の全二重連続音声対話基盤モデル](2026-12-09%20Haru-4B%20%E4%BD%8E%E9%81%85%E5%BB%B6%E3%83%BB%E5%A4%9A%E8%A8%80%E8%AA%9E%E3%81%AE%E5%85%A8%E4%BA%8C%E9%87%8D%E9%80%A3%E7%B6%9A%E9%9F%B3%E5%A3%B0%E5%AF%BE%E8%A9%B1%E5%9F%BA%E7%9B%A4%E3%83%A2%E3%83%87%E3%83%AB.md) (Inference-Latency, Speech-Generation)
+- [2026-12-08 Sovereign Agents](2026-12-08%20Sovereign%20Agents.md) (AI-Safety)
+- [2026-12-04 Get in losers, we’re building AI](2026-12-04%20Get%20in%20losers%2C%20we%E2%80%99re%20building%20AI.md) (AI-Safety)
 
 ## 원문
 

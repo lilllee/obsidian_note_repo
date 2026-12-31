@@ -27,9 +27,9 @@ LLM으로 코드를 작성할수록 담당 엔지니어가 직접 읽고 이해�
 
 ## 관련 글
 
-- [[2026-12-09 Projections]] (Code-Review, Program-Comprehension, Software-Architecture)
-- [[2026-12-08 Bento - 소프트웨어를 분해하며 배우는 앱 GeekNews]] (Program-Comprehension, Software-Architecture)
-- [[2026-12-10 Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요 GeekNews]] (Prompt-Engineering)
+- [2026-12-09 Projections](2026-12-09%20Projections.md) (Code-Review, Program-Comprehension, Software-Architecture)
+- [2026-12-08 Bento - 소프트웨어를 분해하며 배우는 앱 GeekNews](2026-12-08%20Bento%20-%20%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EB%A5%BC%20%EB%B6%84%ED%95%B4%ED%95%98%EB%A9%B0%20%EB%B0%B0%EC%9A%B0%EB%8A%94%20%EC%95%B1%20GeekNews.md) (Program-Comprehension, Software-Architecture)
+- [2026-12-10 Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요 GeekNews](2026-12-10%20Ask%20HN%20AI%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%8A%94%20%EB%8A%A5%EB%A0%A5%EC%9D%80%20%EB%B3%84%20%EC%9D%98%EB%AF%B8%EA%B0%80%20%EC%97%86%EC%9D%84%EA%B9%8C%EC%9A%94%20GeekNews.md) (Prompt-Engineering)
 
 ## 원문
 

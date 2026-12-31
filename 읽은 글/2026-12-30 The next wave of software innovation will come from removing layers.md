@@ -35,7 +35,7 @@ AI 에이전트 덕분에 추상화 레이어를 제거하는 비용이 크게 �
 
 ## 관련 글
 
-- [[2026-12-08 Flectar Mail]] (Rust)
+- [2026-12-08 Flectar Mail](2026-12-08%20Flectar%20Mail.md) (Rust)
 
 ## 원문
 

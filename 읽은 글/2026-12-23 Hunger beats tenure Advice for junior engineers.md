@@ -41,9 +41,9 @@ AI가 실행을 싸게 만들었기 때문에, 이제 주니어 엔지니어는 
 
 ## 관련 글
 
-- [[2026-12-09 Designers aren't being replaced by AI. They're being replaced by colleagues with]] (Job-Displacement, Rapid-Prototyping, User-Research, Product-Design)
-- [[2026-12-23 성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도]] (Career-Development, Workplace-Motivation)
-- [[2026-12-23 개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요 GeekNews]] (User-Research, Product-Design)
+- [2026-12-09 Designers aren't being replaced by AI. They're being replaced by colleagues with](2026-12-09%20Designers%20aren't%20being%20replaced%20by%20AI.%20They're%20being%20replaced%20by%20colleagues%20with.md) (Job-Displacement, Rapid-Prototyping, User-Research, Product-Design)
+- [2026-12-23 성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도](2026-12-23%20%EC%84%B1%EA%B3%BC%EB%8A%94%20%EA%B7%B8%EB%8C%80%EB%A1%9C%EC%9D%B8%EB%8D%B0%20%EB%B3%B4%EB%9E%8C%EC%9D%B4%20%EC%82%AC%EB%9D%BC%EC%A1%8C%EB%8B%A4%EB%A9%B4%2C%20%EB%B2%88%EC%95%84%EC%9B%83%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%9D%BC%20%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%95%84%EC%9B%83%EC%9D%BC%20%EC%88%98%EB%8F%84.md) (Career-Development, Workplace-Motivation)
+- [2026-12-23 개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요 GeekNews](2026-12-23%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80%20%EA%B8%B0%EC%88%A0%20%EB%AC%B8%EC%84%9C%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%A0%A4%EB%A9%B4%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%97%B0%EC%8A%B5%ED%95%B4%EC%95%BC%20%ED%95%A0%EA%B9%8C%EC%9A%94%20GeekNews.md) (User-Research, Product-Design)
 
 ## 원문
 

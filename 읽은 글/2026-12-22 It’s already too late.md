@@ -32,9 +32,9 @@ AI가 디지털 작업의 비용을 0으로 만들고 있어, 지식재산권과
 
 ## 관련 글
 
-- [[2026-12-15 The Amplification Gap]] (AI-Capability-Diffusion, Job-Displacement, AI-Literacy)
-- [[2026-12-04 Get in losers, we’re building AI]] (AI-Capability-Diffusion, AI-Governance, AI-Safety)
-- [[2026-12-08 Sovereign Agents]] (AI-Governance, AI-Safety)
+- [2026-12-15 The Amplification Gap](2026-12-15%20The%20Amplification%20Gap.md) (AI-Capability-Diffusion, Job-Displacement, AI-Literacy)
+- [2026-12-04 Get in losers, we’re building AI](2026-12-04%20Get%20in%20losers%2C%20we%E2%80%99re%20building%20AI.md) (AI-Capability-Diffusion, AI-Governance, AI-Safety)
+- [2026-12-08 Sovereign Agents](2026-12-08%20Sovereign%20Agents.md) (AI-Governance, AI-Safety)
 
 ## 원문
 

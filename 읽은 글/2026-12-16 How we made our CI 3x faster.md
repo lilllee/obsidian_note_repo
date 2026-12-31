@@ -31,7 +31,7 @@ CI를 빠르게 만드는 가장 큰 효과는 도구를 바꾸는 것이 아니
 
 ## 관련 글
 
-- [[2026-12-04 1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다 GeekNews]] (Software-Testing)
+- [2026-12-04 1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다 GeekNews](2026-12-04%201%EB%85%84%EA%B0%84%20%EC%8B%9C%ED%96%89%EC%B0%A9%EC%98%A4%20%EB%81%9D%EC%97%90%20%EB%82%B4%20%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%20%EA%B3%B5%EC%9E%A5%EC%9D%B4%20%EB%A7%88%EC%B9%A8%EB%82%B4%20%EC%88%9C%EC%A1%B0%EB%A1%AD%EA%B2%8C%20%EB%8F%8C%EC%95%84%EA%B0%84%EB%8B%A4%20GeekNews.md) (Software-Testing)
 
 ## 원문
 

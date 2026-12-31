@@ -31,9 +31,9 @@ AI와 에이전시가 결합되어야만 비로소 배가가 만들어지며, �
 
 ## 관련 글
 
-- [[2026-12-09 Designers aren't being replaced by AI. They're being replaced by colleagues with]] (Job-Displacement, Product-Management, AI-Assisted-Design)
-- [[2026-12-10 Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요 GeekNews]] (AI-Literacy)
-- [[2026-12-04 Get in losers, we’re building AI]] (AI-Capability-Diffusion)
+- [2026-12-09 Designers aren't being replaced by AI. They're being replaced by colleagues with](2026-12-09%20Designers%20aren't%20being%20replaced%20by%20AI.%20They're%20being%20replaced%20by%20colleagues%20with.md) (Job-Displacement, Product-Management, AI-Assisted-Design)
+- [2026-12-10 Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요 GeekNews](2026-12-10%20Ask%20HN%20AI%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%8A%94%20%EB%8A%A5%EB%A0%A5%EC%9D%80%20%EB%B3%84%20%EC%9D%98%EB%AF%B8%EA%B0%80%20%EC%97%86%EC%9D%84%EA%B9%8C%EC%9A%94%20GeekNews.md) (AI-Literacy)
+- [2026-12-04 Get in losers, we’re building AI](2026-12-04%20Get%20in%20losers%2C%20we%E2%80%99re%20building%20AI.md) (AI-Capability-Diffusion)
 
 ## 원문
 

@@ -45,9 +45,9 @@ tags:
 
 ## 관련 글
 
-- [[2026-12-10 Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요 GeekNews]] (AI-Agents, Prompt-Engineering)
-- [[2026-12-22 It’s already too late]] (Job-Displacement, AI-Safety)
-- [[2026-12-08 Sovereign Agents]] (AI-Agents, AI-Safety)
+- [2026-12-10 Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요 GeekNews](2026-12-10%20Ask%20HN%20AI%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%8A%94%20%EB%8A%A5%EB%A0%A5%EC%9D%80%20%EB%B3%84%20%EC%9D%98%EB%AF%B8%EA%B0%80%20%EC%97%86%EC%9D%84%EA%B9%8C%EC%9A%94%20GeekNews.md) (AI-Agents, Prompt-Engineering)
+- [2026-12-22 It’s already too late](2026-12-22%20It%E2%80%99s%20already%20too%20late.md) (Job-Displacement, AI-Safety)
+- [2026-12-08 Sovereign Agents](2026-12-08%20Sovereign%20Agents.md) (AI-Agents, AI-Safety)
 
 ## 원문
 

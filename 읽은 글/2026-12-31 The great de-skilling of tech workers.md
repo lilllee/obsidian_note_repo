@@ -38,9 +38,9 @@ AI 에이전트 코딩이 만연해지면서 개발자의 기술이 빠르게 �
 
 ## 관련 글
 
-- [[2026-12-15 Oxide의 기술 리뷰 방식 GeekNews]] (Software-Architecture, Code-Review)
-- [[2026-12-09 Projections]] (Software-Architecture, Code-Review)
-- [[2026-12-23 Hunger beats tenure Advice for junior engineers]] (Job-Displacement, Career-Development)
+- [2026-12-15 Oxide의 기술 리뷰 방식 GeekNews](2026-12-15%20Oxide%EC%9D%98%20%EA%B8%B0%EC%88%A0%20%EB%A6%AC%EB%B7%B0%20%EB%B0%A9%EC%8B%9D%20GeekNews.md) (Software-Architecture, Code-Review)
+- [2026-12-09 Projections](2026-12-09%20Projections.md) (Software-Architecture, Code-Review)
+- [2026-12-23 Hunger beats tenure Advice for junior engineers](2026-12-23%20Hunger%20beats%20tenure%20Advice%20for%20junior%20engineers.md) (Job-Displacement, Career-Development)
 
 ## 원문
 

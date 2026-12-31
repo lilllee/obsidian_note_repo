@@ -37,8 +37,8 @@ AI가 성공적으로 발전하면 20년 안에 반복 지출 없이 자립하�
 
 ## 관련 글
 
-- [[2026-12-22 It’s already too late]] (Job-Displacement, AI-Governance)
-- [[2026-12-09 Elon Musk «There’s a good probability» that we were created in the image of God]] (AI-Superintelligence)
+- [2026-12-22 It’s already too late](2026-12-22%20It%E2%80%99s%20already%20too%20late.md) (Job-Displacement, AI-Governance)
+- [2026-12-09 Elon Musk «There’s a good probability» that we were created in the image of God](2026-12-09%20Elon%20Musk%20%C2%ABThere%E2%80%99s%20a%20good%20probability%C2%BB%20that%20we%20were%20created%20in%20the%20image%20of%20God.md) (AI-Superintelligence)
 
 ## 원문
 

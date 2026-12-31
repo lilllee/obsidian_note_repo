@@ -89,9 +89,10 @@ export function collect(root = ROOT) {
 
 // ---------- README ----------
 
-const md = (text) => text.replace(/\s+/g, " ").replace(/[\\`*_{}[\]<>()#+!|~]/g, "\\$&");
+export const md = (text) => text.replace(/\s+/g, " ").replace(/[\\`*_{}[\]<>()#+!|~]/g, "\\$&");
 const escapeParens = (text) => text.replace(/[()<>]/g, (ch) => `%${ch.charCodeAt(0).toString(16)}`);
-const noteLink = (note) => `[${md(note.title)}](${note.file.split("/").map((part) => escapeParens(encodeURIComponent(part))).join("/")})`;
+export const hrefOf = (file) => file.split("/").map((part) => escapeParens(encodeURIComponent(part))).join("/");
+const noteLink = (note) => `[${md(note.title)}](${hrefOf(note.file)})`;
 const monthDay = (note) => note.saved.slice(5).replace("-", ".");
 
 // 글 하나를 한 줄에 쓴다. 요약이 줄 첫머리에 오면 "- " 나 "---" 가 목록이나 제목으로 읽힌다.

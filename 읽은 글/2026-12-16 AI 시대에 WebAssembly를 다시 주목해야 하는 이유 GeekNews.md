@@ -31,9 +31,9 @@ AI가 WebAssembly의 개발 비용과 툴체인 복잡성을 낮추면서, 동�
 
 ## 관련 글
 
-- [[2026-12-10 Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요 GeekNews]] (AI-Agents)
-- [[2026-12-09 Chopin]] (AI-Agents)
-- [[2026-12-08 Sovereign Agents]] (AI-Agents)
+- [2026-12-10 Ask HN AI를 잘 쓰는 능력은 별 의미가 없을까요 GeekNews](2026-12-10%20Ask%20HN%20AI%EB%A5%BC%20%EC%9E%98%20%EC%93%B0%EB%8A%94%20%EB%8A%A5%EB%A0%A5%EC%9D%80%20%EB%B3%84%20%EC%9D%98%EB%AF%B8%EA%B0%80%20%EC%97%86%EC%9D%84%EA%B9%8C%EC%9A%94%20GeekNews.md) (AI-Agents)
+- [2026-12-09 Chopin](2026-12-09%20Chopin.md) (AI-Agents)
+- [2026-12-08 Sovereign Agents](2026-12-08%20Sovereign%20Agents.md) (AI-Agents)
 
 ## 원문
 
